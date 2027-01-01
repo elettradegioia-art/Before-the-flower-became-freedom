@@ -1,7 +1,6 @@
 # Before the Flower Became Freedom
 **A Digital Edition of *Fior di tomba* (Nigra 19, Versions A–G & I) and Its Comparative Evolutions**
 
-
 ## Core Argument
 This digital edition argues that the "flower on the grave" motif is best understood as a **modular narrative unit** rather than proof of direct, unbroken descent from a single nineteenth-century ballad to the partisan anthem *Bella ciao*.
 
@@ -48,7 +47,6 @@ Zenodo:
 Public-domain sources & facsimiles: Nineteenth-century witnesses (e.g., Nigra 1888) are treated as public domain; faithful reproductions belong in images/.
 Encoding, scripts & commentary: Licensed under CC BY-NC-ND 4.0 (see LICENSE).
 Copyright-sensitive & modern witnesses: Files for mondine, the 1964 partisan version, Manu Chao, Blake, La casa de papel, and Becky G contain metadata, provenance notes, and analytical commentary only (full lyrics omitted).
-```
 
 ```
 ## AI disclosure
