@@ -43,7 +43,7 @@ before-the-flower-became-freedom/
 ## Validation & Deployment
 Run TEI checks from the repository root before committing or archiving:
 python3 scripts/validate_tei.py
-GitHub:
+GitHub: https://github.com/elettradegioia-art/Before-the-flower-became-freedom.git
 Zenodo:
 ```
 
