@@ -36,7 +36,6 @@ before-the-flower-became-freedom/
 * Primary ballads (Nigra 19, A–G & I) retain line-level editorial numbering, `<caesura/>`, speaker tags, and motif pointers (`#m_awakening`, `#m_burial`, `#m_flower`, `#m_passersby`, `#m_cause`).
 * Editorial notes flag textual anomalies explicitly (for example, the *Le due tombe* closing passage in `19F` and orthographic/linguistic variants in modern adaptations).
 ```
-
 ```
 ## Validation & Deployment
 Run TEI checks from the repository root before committing or archiving:
@@ -44,7 +43,6 @@ python3 scripts/validate_tei.py
 GitHub:
 Zenodo:
 ```
-
 ```
 ## Rights, Licensing & Copyright Policy
 Public-domain sources & facsimiles: Nineteenth-century witnesses (e.g., Nigra 1888) are treated as public domain; faithful reproductions belong in images/.
