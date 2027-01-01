@@ -1,8 +1,6 @@
 # Before the Flower Became Freedom
 **A Digital Edition of *Fior di tomba* (Nigra 19, Versions A–G & I) and Its Comparative Evolutions**
 
-*Course:* Text as Data 2026–27 (University of Antwerp)  
-*Instructors:* Mike Kestemont & Sofie Moors  
 
 ## Core Argument
 This digital edition argues that the "flower on the grave" motif is best understood as a **modular narrative unit** rather than proof of direct, unbroken descent from a single nineteenth-century ballad to the partisan anthem *Bella ciao*.
