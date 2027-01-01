@@ -1,6 +1,9 @@
 # Before the Flower Became Freedom
 **A Digital Edition of *Fior di tomba* (Nigra 19, Versions A–G & I) and Its Comparative Evolutions**
 
+*Course:* Text as Data 2026–27 (University of Antwerp)  
+*Instructors:* Mike Kestemont & Sofie Moors  
+
 ## Core Argument
 This digital edition argues that the "flower on the grave" motif is best understood as a **modular narrative unit** rather than proof of direct, unbroken descent from a single nineteenth-century ballad to the partisan anthem *Bella ciao*.
 
@@ -34,17 +37,24 @@ before-the-flower-became-freedom/
 ## Encoding and motif taxonomy
 * Primary ballads (Nigra 19, A–G & I) retain line-level editorial numbering, `<caesura/>`, speaker tags, and motif pointers (`#m_awakening`, `#m_burial`, `#m_flower`, `#m_passersby`, `#m_cause`).
 * Editorial notes flag textual anomalies explicitly (for example, the *Le due tombe* closing passage in `19F` and orthographic/linguistic variants in modern adaptations).
+```
 
+```
 ## Validation & Deployment
 Run TEI checks from the repository root before committing or archiving:
 python3 scripts/validate_tei.py
 GitHub:
 Zenodo:
+```
 
+```
 ## Rights, Licensing & Copyright Policy
 Public-domain sources & facsimiles: Nineteenth-century witnesses (e.g., Nigra 1888) are treated as public domain; faithful reproductions belong in images/.
 Encoding, scripts & commentary: Licensed under CC BY-NC-ND 4.0 (see LICENSE).
 Copyright-sensitive & modern witnesses: Files for mondine, the 1964 partisan version, Manu Chao, Blake, La casa de papel, and Becky G contain metadata, provenance notes, and analytical commentary only (full lyrics omitted).
+```
 
+```
 ## AI disclosure
 Chat GPT and Claude AI tools have been used to assist with initial TEI structuring, metadata normalization and validation scripting. All transcriptions, motif annotations, dates and rights claims require editorial verification against primary sources. 
+```
