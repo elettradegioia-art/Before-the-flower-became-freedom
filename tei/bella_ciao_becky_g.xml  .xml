@@ -1,0 +1,172 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bella Ciao: Becky G’s multilingual adaptation</title>
+        <respStmt>
+          <resp>Scholarly documentation and editorial analysis</resp>
+          <name>Editor of this digital edition</name>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition>Research edition; lyrics omitted</edition>
+      </editionStmt>
+      <publicationStmt>
+        <p>Scholarly research documentation. Full lyrics are not reproduced because of copyright considerations. The copyright status of the adaptation, arrangement, recording and video has not been independently established. This file does not assert that any of these materials are in the public domain or available under an open licence.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <listBibl>
+          <bibl xml:id="becky-g-recording" type="recording">
+            <title>Bella Ciao</title>
+            <respStmt>
+              <resp>Performer</resp>
+              <name>Becky G</name>
+            </respStmt>
+            <date when="2021-12-01">1 December 2021 (release reported by contemporary coverage; the official artist-channel upload history includes a related video dated 6 December 2021).</date>
+            <note>Official artist-channel description credits Kemosabe Records/RCA Records, song production by Stephen “Di Genius” MacGregor, and sound mix by Racket Sound.</note>
+            <ptr target="https://www.youtube.com/watch?v=6O8yVeM_V-I"/>
+            <ptr target="https://www.youtube.com/watch?v=l5TMjYj-8MQ"/>
+          </bibl>
+          <bibl xml:id="lyrics-source" type="lyrics">
+            <title>Bella Ciao</title>
+            <ptr target="https://www.letras.com/becky-g/bella-ciao/"/>
+            <note>Secondary online transcription consulted for a copyright-conscious comparison. It is user-contributed or platform-mediated textual evidence, not an official lyric sheet and not a substitute for checking the audio.</note>
+          </bibl>
+          <bibl xml:id="becky-g-official-video" type="audiovisual">
+            <author>Becky G</author>
+            <title>Becky G - Bella Ciao (Official Video)</title>
+            <date when="2021-12-06">6 December 2021</date>
+            <publisher>Becky G Official Artist Channel</publisher>
+            <ptr target="https://www.youtube.com/watch?v=l5TMjYj-8MQ"/>
+            <note>Official artist-channel upload. Its description identifies the song as made “for La Casa De Papel (Netflix)” and supplies label, production, direction, creative and sound-mix credits.</note>
+          </bibl>
+          <bibl xml:id="becky-g-netflix-video" type="audiovisual">
+            <author>Becky G</author>
+            <title>Bella Ciao (From the Netflix Series “Casa de Papel”)</title>
+            <date when="2021-12-01">1 December 2021</date>
+            <publisher>Becky G Official Artist Channel</publisher>
+            <ptr target="https://www.youtube.com/watch?v=6O8yVeM_V-I"/>
+            <note>Official artist-channel upload associated with the Netflix series.</note>
+          </bibl>
+          <bibl xml:id="bankrobber-production" type="production-documentation">
+            <author>Bankrobber Projects</author>
+            <title>Netflix x Becky G</title>
+            <date when="2021">2021</date>
+            <ptr target="https://www.bankrobberprojects.com/projects/netflix-x-becky-g/"/>
+            <note>Production-company project page identifies Netflix as client, La Casa de Papel as the show, and lists concepting, music supervision and production. It describes the song's role in the series and the Becky G project.</note>
+          </bibl>
+          <bibl xml:id="treccani-bella-ciao" type="historical-reference">
+            <author>Treccani</author>
+            <title>La vera storia di Bella ciao</title>
+            <date when="2016-05-06">6 May 2016</date>
+            <ptr target="https://www.treccani.it/magazine/atlante/cultura/articoli/La_vera_storia_di_Bella_ciao.html"/>
+            <note>Historical overview stressing the uncertainty of the song's origins, its limited wartime circulation in some partisan formations, and its later consolidation as a symbol of the Resistance.</note>
+          </bibl>
+          <bibl xml:id="transnational-activism-article" type="scholarly-article">
+            <title>“Bella ciao”: A portable monument for transnational activism</title>
+            <ptr target="https://journals.sagepub.com/doi/10.1177/13678779221145374"/>
+            <note>Scholarly discussion of the song's circulation, oral transmission, variants and reuse in different political and cultural contexts.</note>
+          </bibl>
+          <bibl xml:id="nme-becky-g" type="press-coverage">
+            <author>Adam Starkey</author>
+            <title>Listen to Becky G’s twist on ‘Bella Ciao’ for Netflix’s ‘Money Heist’</title>
+            <date when="2021-12-02">2 December 2021</date>
+            <publisher>NME</publisher>
+            <ptr target="https://www.nme.com/news/music/listen-becky-gs-twist-bella-ciao-netflix-money-heist-3109762"/>
+            <note>Contemporary coverage describes an up-tempo reggaeton beat and reports that Becky G sings in Italian.</note>
+          </bibl>
+          <bibl xml:id="lyrics-transcription" type="secondary-lyrics">
+            <title>Becky G - Bella Ciao lyrics</title>
+            <publisher>LyricsTranslate</publisher>
+            <ptr target="https://lyricstranslate.com/en/becky-g-bella-ciao-lyrics.html"/>
+            <note>Secondary transcription consulted to identify reported language switches and stanza-level correspondences. Not an official source; readings must be checked against the recording.</note>
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>This edition documents selected textual, linguistic, musical and audiovisual features without reproducing the complete lyrics. Official artist-channel and production-company documentation is used for release and production credits; contemporary press coverage is used for the reported reggaeton treatment; secondary lyric transcriptions are used provisionally for language comparison. Claims that depend on the exact audio or video remain subject to direct verification and timecoded observation.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="it">Italian; the principal language of the inherited song text</language>
+        <language ident="en">English; used in phrases inserted into several stanzas</language>
+        <language ident="es">Spanish; a small number of words are reported in the closing stanza of a secondary transcription</language>
+      </langUsage>
+      <textClass>
+        <keywords>
+          <term>adaptation</term>
+          <term>code-switching</term>
+          <term>partisan resistance</term>
+          <term>popular music</term>
+          <term>audiovisual intertextuality</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Removed an inaccurate keyword scheme. Edited with AI assistance (Claude); to be checked by the editor.</change><change when="2026-12-29">Added official artist-channel and production-company documentation, historical and scholarly references, a qualified stanza-level language comparison, attributed musical-production information, and direct links to the official video uploads.</change>
+    </revisionDesc>
+  </teiHeader>
+
+  <text>
+    <body>
+      <div type="song" xml:id="bella-ciao-becky-g">
+        <head>Bella Ciao</head>
+        <note type="editorial">This edition concerns Becky G’s 2021 version of “Bella Ciao”. It is described provisionally as a predominantly Italian-English adaptation with a brief multilingual passage in the closing stanza, on the basis of secondary lyric transcription. Full lyrics are not reproduced.</note>
+
+        <div type="textual-structure" xml:id="textual-structure">
+          <head>Textual structure and language</head>
+          <p>The project draft and available secondary transcriptions present the song as a six-stanza adaptation with a recurring “Bella ciao” refrain. The stanza sequence broadly follows the familiar narrative progression of the inherited song: awakening and discovery of the invader; an appeal to the partisan; the possibility of dying as a partisan; burial in the mountains; the flower seen by passers-by; and the flower as a memorial to the person who died for freedom. The precise wording and stanza boundaries should be checked against the official recording.</p>
+          <p>The available transcription indicates that Italian remains the principal language, while English phrases are inserted into the first, second and fourth stanzas. The final stanza is more extensively mixed: the transcription includes the Spanish form “eres” alongside English wording and Italian material. The most accurate provisional description is therefore a predominantly Italian-English adaptation with a brief Italian-English-Spanish passage, rather than a uniformly bilingual text.</p>
+          <p>Secondary transcriptions are not consistent in their rendering of the partisan figure: one gives the Italian form “partigiano”, while another renders it as “partisano”. The standard Italian form is “partigiano”; “partisano” corresponds to the Spanish form. The edition should preserve this as a transcriptional variant rather than silently normalising it. The audio should be checked to determine whether the distinction is audible or merely orthographic.</p>
+          <p>The adaptation retains the main narrative and symbolic sequence of the traditional song, including the partisan figure, burial in the mountains, the flower and the association with freedom. It introduces English wording into the opening, the appeal to the partisan and the burial passage, while the closing stanza uses a more conspicuous multilingual mixture. This is a functional comparison, not a diplomatic transcription: it identifies retained motifs and language shifts without reproducing the copyrighted lyrics.</p>
+          <p>These observations derive from secondary online lyric transcriptions and should be treated as provisional until collated directly with the official recording. The transcriptions are not official lyric sheets and may differ in spelling, punctuation or segmentation.</p>
+        </div>
+
+        <div type="musical-analysis" xml:id="musical-analysis">
+          <head>Musical analysis</head>
+          <p>Contemporary coverage describes Becky G’s version as using an up-tempo reggaeton beat. This supports describing the adaptation as a recontextualisation of the familiar folk-song material within a contemporary Latin popular-music framework. The recurring “Bella ciao” refrain provides a recognisable point of continuity with earlier versions, while the new rhythmic setting changes the performance context and gives the song a more dance-oriented popular-music profile.</p>
+          <p>The official artist-channel credits identify Stephen “Di Genius” MacGregor for song production and Racket Sound for sound mixing. These are production credits, not evidence by themselves of particular instruments or recording techniques. The available documentation does not establish a precise tempo, metre, instrument list, vocal register, harmony pattern or detailed production effects; this edition therefore does not assign those features without direct listening-based verification.</p>
+          <p>At the level of musical function, the adaptation balances recognisability and transformation. The inherited melody and refrain maintain the song’s link with its established cultural memory, while the reggaeton rhythmic treatment and multilingual phrasing reposition it for a contemporary global pop audience. The contrast between the historical associations of the song and its modern popular-music arrangement is central to the edition’s interpretation.</p>
+        </div>
+
+        <div type="visual-intertextuality" xml:id="visual-intertextuality">
+          <head>Visual intertextuality</head>
+          <p>The project draft identifies visual elements associated with <title>La casa de papel</title> (international title: <title>Money Heist</title>), including Salvador Dalí-style masks, red clothing and a setting associated with a robbery. If these elements are visible in the video being analysed, they can be described as visual references that invite comparison with the series.</p>
+          <p>The connection with <title>La casa de papel</title> is not based on visual resemblance alone. The official artist-channel description presents the recording as being made for the Netflix series, and Bankrobber Projects identifies Netflix as the client and <title>La casa de papel</title> as the show for which the project was developed. The red jumpsuit, mask and gold imagery reported in contemporary coverage can therefore be discussed as part of a documented promotional relationship, while specific interpretations of individual shots should still be grounded in the video itself.</p>
+          <p>The video analysis should identify the specific scenes or shots that support this interpretation. Any claims about costumes, props, setting or editing should be based on the video included in this edition.</p>
+        </div>
+
+        <div type="cultural-context" xml:id="cultural-context">
+          <head>Cultural and historical context</head>
+          <p>The history of “Bella Ciao” requires careful qualification. Treccani notes that the origins of both text and melody remain uncertain and that the song’s circulation during the Resistance was more limited than its later reputation might suggest. Its consolidation as a widely recognised symbol of the Italian Resistance took place especially in the post-war period. The song subsequently circulated internationally and was reused in political, commemorative and popular contexts.</p>
+          <p>Becky G’s 2021 version belongs to this later history of circulation and reinterpretation. Its association with <title>La casa de papel</title>, its reggaeton treatment and its multilingual wording place the song in a contemporary audiovisual and popular-music context. The adaptation should not be treated as identical to the historical partisan song: the edition instead considers how the inherited narrative and symbols are retained while language, arrangement and promotional context change.</p>
+        </div>
+
+        <div type="video-resource" xml:id="video-resource">
+          <head>Video of the song</head>
+          <p>The preferred audiovisual witness for this edition is the official music video published on Becky G’s Official Artist Channel. The artist-channel description identifies the project as being made for <title>La casa de papel</title> (Netflix). If another upload or edit is analysed, its metadata should be recorded separately.</p>
+          <list>
+            <item><label>Official video URL:</label> <ref target="https://www.youtube.com/watch?v=l5TMjYj-8MQ">Becky G - Bella Ciao (Official Video)</ref></item>
+            <item><label>Related official upload:</label> <ref target="https://www.youtube.com/watch?v=6O8yVeM_V-I">Becky G - Bella Ciao (From the Netflix Series “Casa de Papel”)</ref></item>
+            <item><label>Platform:</label> YouTube.</item>
+            <item><label>Uploader or channel:</label> Becky G (Official Artist Channel).</item>
+            <item><label>Publication date:</label> 6 December 2021 for the “Official Video” upload; a related official artist-channel upload is dated 1 December 2021.</item>
+            <item><label>Date accessed:</label> 29 December 2026</item>
+            <item><label>Version analysed:</label> Official music video; specify which of the two official uploads is used for shot-level analysis.</item>
+          </list>
+          <note type="editorial">For reproducibility, record the exact upload consulted and add timecodes for any visual or musical observations. Do not assume that related uploads have identical edits, duration or metadata.</note>
+        </div>
+
+        <div type="rights" xml:id="rights">
+          <head>Copyright and rights considerations</head>
+          <p>The traditional song, any later textual adaptation, the musical arrangement, the sound recording and the audiovisual video may be subject to distinct rights. The inclusion of a link in this edition does not imply permission to reproduce or redistribute the linked material. No public-domain or open-licence status is assumed.</p>
+          <p>Full lyrics are omitted. Any short quotations included in a future version should be limited to what is necessary for scholarly analysis and accompanied by an appropriate source reference.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

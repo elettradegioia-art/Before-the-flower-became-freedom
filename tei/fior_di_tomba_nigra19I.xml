@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="nigra-19I">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Fior di tomba (Nigra 19), version I: a digital transcription</title>
+        <respStmt><resp>Transcription from a screenshot and TEI encoding, AI-assisted by ChatGPT, to be checked by the editor</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <publicationStmt><p>Working file for a student digital edition of Bella ciao. The nineteenth-century text is in the public domain; the licence for the encoding is still to be chosen by the editor.</p></publicationStmt>
+      <sourceDesc>
+        <listBibl>
+          <bibl xml:id="nigra1888"><author>Costantino Nigra</author>, <title level="m">Canti popolari del Piemonte</title>, <pubPlace>Torino</pubPlace>: <publisher>Ermanno Loescher</publisher>, <date when="1888">1888</date>, no. 19, version I. <note>Page number not visible in the screenshot. Imprint to be checked against the title page.</note> <ref target="https://books.google.it/books?id=X9OxmIomIxgC&amp;pg=PR3&amp;hl=it&amp;source=gbs_selected_pages&amp;cad=1#v=onepage&amp;q&amp;f=false">Google Libri</ref></bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc><p>Comparison of the flower-on-the-grave motif in this ballad and in Bella ciao.</p></projectDesc>
+      <editorialDecl><p>Spelling, punctuation and dashes follow the page image. The wide space between hemistichs is encoded as caesura. All lines have an editorial number; the print numbers only even lines. Apostrophes are typographic. Uncertain readings are marked unclear.</p></editorialDecl>
+      <classDecl><taxonomy xml:id="motifs"><category xml:id="m_awakening"><catDesc>Awakening</catDesc></category><category xml:id="m_burial"><catDesc>Request for burial</catDesc></category><category xml:id="m_flower"><catDesc>Flower on the grave</catDesc></category><category xml:id="m_passersby"><catDesc>Passers-by</catDesc></category><category xml:id="m_cause"><catDesc>Why the dead are remembered</catDesc></category></taxonomy></classDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage><language ident="vec">Venetian</language><language ident="it">Italian (mixed forms in the poem, source note)</language><language ident="en">English (editorial text)</language></langUsage>
+      <particDesc><listPerson><person xml:id="fia"><persName>The daughter</persName></person><person xml:id="parent"><persName>The mother</persName></person></listPerson></particDesc>
+    </profileDesc>
+    <revisionDesc><change when="2026-12-29">First transcription and encoding.</change></revisionDesc>
+  </teiHeader>
+  <facsimile><graphic xml:id="img" url="Screenshot_2026-12-29_132808.png"/></facsimile>
+  <text xml:lang="en">
+    <front>
+      <div type="textualDescription"><head>Textual description</head>
+        <p>Version I, headed Lezione veneziana, has fourteen long lines in two hemistichs. The speaker rises before sunrise, sees her first love and later finds him talking to another girl. She tells her mother that she will pretend to be dead, and asks for a coffin for her parents, her love and herself, with a flower that passers-by will recognise as that of Rosettina, who died for love. Two closing lines return to her plea to the mother.</p></div>
+      <div type="context"><head>Context</head>
+        <p>The source note places the version in Venice and names Guglielmo Stefani as the person who communicated it. Nigra prints it under no. 19, Fior di tomba.</p></div>
+      <div type="comparison"><head>Relation to Bella ciao</head>
+        <p>The early rising recalls the opening of Bella ciao; the flower and passers-by can also be compared. Here the story concerns jealousy and love, not an invader or freedom. Resemblance does not by itself prove descent.</p></div>
+    </front>
+    <body>
+      <div type="poem" n="19I" xml:lang="vec" facs="#img" corresp="#nigra1888">
+        <head>I</head><head type="sub">Lezione veneziana.</head>
+        <lg type="ballad">
+          <l n="1" xml:id="I1"><seg ana="#m_awakening">Sta matin me son levata<caesura/> prima ancora che spunta el sol,</seg></l>
+          <l n="2" xml:id="I2">E a la finestra me son trata<caesura/> e g’ò visto el mio primo amor.</l>
+          <l n="3" xml:id="I3">Sta matina so andata in piazza<caesura/> e g’ò visto el mio primo amor;</l>
+          <l n="4" xml:id="I4">El parlava co una ragazza;<caesura/> ahi che pena! ahi che dolor!</l>
+          <l n="5" xml:id="I5"><said who="#fia">Siora mare, sarè la porta,<caesura/> che non entra qua più nissun;</said></l>
+          <l n="6" xml:id="I6"><said who="#fia">Voi far finta d’esser morta,<caesura/> voi far pianzer qualchedun.</said></l>
+          <l n="7" xml:id="I7"><said who="#fia"><seg ana="#m_burial">Voi far fare ’na cassa fonda<caesura/> chè ghe stemo drento in tre:</seg></said></l>
+          <l n="8" xml:id="I8"><said who="#fia"><seg ana="#m_burial">Lo mio padre, la mia madre,<caesura/> lo mio amore in braccio a me.</seg></said></l>
+          <l n="9" xml:id="I9"><said who="#fia"><seg ana="#m_flower">E po’ in fondo de quella cassa<caesura/> impianteremo un gran bel fior,</seg></said></l>
+          <l n="10" xml:id="I10"><said who="#fia"><seg ana="#m_flower">Alla sera l’impianteremo,<caesura/> la matina el sarà fiorì.</seg></said></l>
+          <l n="11" xml:id="I11"><said who="#fia"><seg ana="#m_passersby">Tutti quelli che passeranno<caesura/> oh! diranno, oh che bel fior!</seg></said></l>
+          <l n="12" xml:id="I12"><said who="#fia"><seg ana="#m_cause">Questo è ’l fior de Rosettina<caesura/> che xe morta per amor.</seg></said></l>
+          <l n="13" xml:id="I13"><said who="#fia">Siora mare, lassé che lo ama,<caesura/> chè l’è stà el mio primo amor,</said></l>
+          <l n="14" xml:id="I14"><said who="#fia">Se no ghe ogio, mor ogni fiama,<caesura/> za non m’avete fato do cor.</said></l>
+          </lg>
+        <trailer xml:lang="it">(<hi rend="italic">Venezia</hi>. Comunicata da <persName rend="smallcaps">Guglielmo Stefani</persName>)</trailer></div>
+    </body>
+  </text>
+</TEI>

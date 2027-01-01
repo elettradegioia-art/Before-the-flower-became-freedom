@@ -1,0 +1,226 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bella Ciao: Blake's English-language Version (for Vittorio Arrigoni)</title>
+        <respStmt>
+          <resp>TEI encoding and editorial preparation</resp>
+          <name>Editorial project</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>
+          This file contains editorial description and analysis rather than
+          the complete lyrics. The copyright status of the particular
+          adaptation, arrangement and recording has not been independently
+          established. Permission for redistribution has not been verified;
+          the complete lyrics are therefore not reproduced.
+        </p>
+      </publicationStmt>
+      <sourceDesc>
+        <listBibl>
+          <bibl xml:id="bandcamp-track">
+            <title>Bella Ciao (for Vittorio Arrigoni)</title>
+            <author>Blake</author>
+            <title level="m">Holy Roller</title>
+            <date when="2017-04-15">15 April 2017 (album release date)</date>
+            <ref target="https://thisisblake.bandcamp.com/track/bella-ciao-for-vittorio-arrigoni">
+              Bandcamp track page
+            </ref>
+            <note>The Bandcamp album page identifies 15 April 2017 as the release date of Holy Roller. The track page credits the song as traditional, arranged by Blake; 
+            the album-level credits identify Bella Ciao as traditional, arranged by Pugsley. This difference is recorded rather than silently reconciled.</note>
+          </bibl>
+          <bibl xml:id="guardian-arrigoni">
+            <title>Italian peace activist murdered in Gaza</title>
+            <author>The Guardian</author>
+            <date when="2011-04-15">15 April 2011</date>
+            <ref target="https://www.theguardian.com/world/2011/apr/15/italian-peace-activist-murdered-gaza">
+              The Guardian article
+            </ref>
+          </bibl>
+          <bibl xml:id="bandcamp-album">
+            <title>Holy Roller</title>
+            <author>Blake</author>
+            <ref target="https://thisisblake.bandcamp.com/album/holy-roller">Online source</ref>
+            <note>Album-level release date and credits. The page lists Bella Ciao at 3:03, identifies Blake as producer, and credits the arrangement to Pugsley.</note>
+          </bibl>
+          <bibl xml:id="antiwar-songs-blake">
+            <title>Bella Ciao (for Vittorio Arrigoni): English version by Blake</title>
+            <author>Antiwar Songs</author>
+            <ref target="https://www.antiwarsongs.org/canzone.php?id=722&amp;lang=en">Online source</ref>
+            <note>Supplementary record identifying the English version, its language, the Holy Roller release and the contributor's submission date.</note>
+          </bibl>
+          <bibl xml:id="italian-text-source">
+            <title>Bella Ciao: Italian partisan version</title>
+            <author>Canzoniere Popolare Italiano</author>
+            <ref target="https://www.canzonierepopolareitaliano.it/spip.php?article134">Online source</ref>
+            <note>Online textual source listed in the companion edition of the Italian partisan version. The comparison concerns broad textual features and does not assume that every witness has identical wording.</note>
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>This edition documents and analyses Blake's English-language adaptation of Bella Ciao, dedicated to Vittorio Arrigoni. The complete lyrics are not transcribed.</p></projectDesc>
+      <editorialDecl>
+        <p>The commentary is based on the track and album information published on Blake's Bandcamp pages, the English-language text documented there, the comparative source listed in the bibliography, and the supplied editorial draft. Musical instrumentation and personnel are reported from the release credits. Claims about tempo, metre, vocal delivery, melodic variation and production detail require a separately documented listening analysis. Interpretative statements are readings of the song, not claims about the artist's intentions. The full lyrics are not reproduced.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <abstract>
+        <p>A study of Blake's English-language adaptation of Bella Ciao (Holy Roller, 2017), compared with the Italian partisan version.</p></abstract>
+      <langUsage>
+        <language ident="en">English: language of the version and editorial commentary</language>
+        <language ident="it">Italian: language of the partisan song used for comparison</language>
+      </langUsage>
+      <textClass>
+        <keywords>
+          <term>Bella Ciao</term>
+          <term>Blake</term>
+          <term>English-language adaptation</term>
+          <term>Vittorio Arrigoni</term>
+          <term>Italian partisan song</term>
+          <term>Resistance</term>
+          <term>Freedom</term>
+          <term>Collective memory</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Removed placeholders, unfinished worksheet and duplicated sentences. Edited with AI assistance (Claude); to be checked by the editor.</change><change when="2026-12-29">
+        Revised metadata and TEI structure; expanded the content and
+        textual descriptions; clarified the historical context and
+        source references; added a video-link section and editorial
+        notes on rights and verification.
+      </change>
+      <change when="2026-12-29">Expanded comparative textual analysis; added a musical-credit and listening-analysis section; improved source documentation and distinguished documented credits from observations requiring direct listening.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="en">
+    <body>
+      <div type="song-study" xml:id="blake-bella-ciao-study">
+        <head>Bella Ciao: Blake's English-language Version</head>
+        <note type="editorial" xml:id="lyrics-omission">
+          This document is an editorial study, not a complete transcription
+          of the song. The lyrics are not reproduced because the rights
+          status of the adaptation and recording, and permission to
+          redistribute the text, have not been established.
+        </note>
+        <div type="video-recording" xml:id="video-recording">
+          <head>Video recording</head>
+          <p>
+            Video or performance associated with this version:
+            <ref target="https://www.youtube.com/watch?v=_ZPG7scIhiw">YouTube video (attribution to be verified)</ref>.
+          </p>
+        </div>
+        <div type="content-description" xml:id="content-description">
+          <head>Content description</head>
+          <p>The song follows a first-person speaker who wakes to discover an enemy nearby, asks a partisan to take them along, and imagines dying while fighting for freedom. The speaker requests burial high in the mountains, beneath a flower that will be recognised by people who pass by. As in the Italian partisan version, the flower turns an individual death into a public sign of remembrance.</p>
+          <p>The track title dedicates the version to Vittorio Arrigoni. This gives the adaptation a commemorative frame and invites a reading that connects the song's inherited language of resistance with a more recent activist figure. This is an interpretation of the dedication, not a documented statement of Blake's intentions.</p>
+        </div>
+        <div type="textual-description" xml:id="textual-description">
+          <head>Textual description</head>
+          <p>The English version preserves the Italian song's recognisable narrative sequence: the speaker wakes to find an enemy present, addresses a partisan, anticipates death in the struggle, requests burial on a mountain, and imagines a flower becoming a sign remembered by passers-by. The recurring Italian refrain Bella Ciao is retained, maintaining a direct link with the source song.</p>
+          <p>The adaptation nevertheless changes the emphasis of the narrative. Where the Italian partisan text frames the speaker's possible death through the identity of dying as a partisan, Blake's English wording makes the cause explicit by referring to fighting for freedom. The partisan is retained in the direct address, but the closing identification of the dead figure uses the broader designation of a freedom fighter. This makes the political value of the sacrifice more immediately legible in English while making the historically specific partisan identity less central in the final image.</p>
+          <p>There is also a change in the speaker's stance. The Italian wording commonly expresses a feeling or expectation of dying; the English version presents the speaker as ready to die. The English phrasing can therefore sound more explicitly resolute. This is an effect of the wording, not evidence about the adapter's intention.</p>
+          <p>The closing flower image is developed more expansively in Blake's version. The Italian text moves from the people who pass by to the recognition of the flower as that of the partisan who died for freedom. The English version turns this recognition into a more extended reported exchange and names the figure as a freedom fighter, ending with the related concept of liberty. The adaptation thus preserves the flower as a memorial sign while spelling out the political meaning of the image.</p>
+          <p>The repeated refrain remains the principal formal point of continuity. The Bandcamp text presents it between successive narrative units, supporting a strophic, refrain-based design. Claims about exact rhyme schemes, syllable counts or line-by-line metrical equivalence remain provisional until an authorised transcription is collated with the recording. The English wording is not simply a literal translation: it includes explanatory choices that reshape emphasis.</p>
+        </div>
+        <div type="comparative-analysis" xml:id="comparative-analysis">
+          <head>Comparison with the Italian partisan version</head>
+          <p>
+            <label>Narrative sequence: </label>
+            <seg>Both versions retain the broad progression from awakening and discovery of an enemy to the appeal to a partisan, the prospect of death, burial in the mountains and the flower as a memorial image.</seg>
+          </p>
+          <p>
+            <label>Political vocabulary: </label>
+            <seg>The English text retains the address to the partisan but shifts the emphasis in the death stanza from dying in the role of a partisan to fighting for freedom. In the closing identification, the historically specific partisan becomes a freedom fighter.</seg>
+          </p>
+          <p>
+            <label>Freedom and liberty: </label>
+            <seg>The English version uses both freedom and liberty in its final movement. This lexical variation reinforces the political meaning of the sacrifice, whereas the Italian text's closing formulation centres on freedom.</seg>
+          </p>
+          <p>
+            <label>The flower and remembrance: </label>
+            <seg>The flower remains the central memorial symbol in both versions. Blake's text expands the recognition scene, giving passers-by a more explicit verbal response and explaining the flower's association with the freedom fighter.</seg>
+          </p>
+          <p>
+            <label>Adaptation rather than literal translation: </label>
+            <seg>These changes suggest an adaptation that preserves the source song's narrative architecture and refrain while making some political implications more explicit in English. This describes textual effects and does not establish the adapter's motives.</seg>
+          </p>
+        </div>
+        <div type="musical-analysis" xml:id="musical-analysis">
+          <head>Musical and performance description</head>
+          <p>The Bandcamp track credits Blake with vocals, acoustic guitar, mandolin, bass and percussion. The album page gives the track a duration of 3:03 and identifies Blake as producer. These credits establish a multi-instrumental performance by one credited performer, with instrumentation centred on acoustic string instruments and percussion. The credits do not, by themselves, establish the exact rhythm, tempo, metre, arrangement pattern or vocal style.</p>
+          </div>
+        <div type="historical-context" xml:id="historical-context">
+          <head>Historical context: the dedication to Vittorio Arrigoni</head>
+          <p>
+            Blake's track is dedicated to
+            <persName>Vittorio Arrigoni</persName>, as indicated by the
+            parenthetical dedication in the track title. Arrigoni was an
+            Italian activist and journalist who worked in the Gaza Strip.
+            He was kidnapped and killed in 2011. The Guardian article
+            listed in the source description reports on his death.
+          </p>
+          <p>
+            The dedication places the song in a commemorative context.
+            By connecting <title>Bella Ciao</title>, a song widely associated
+            with anti-fascist resistance, to Arrigoni, the adaptation can
+            be read as drawing a connection between historical memories
+            of resistance and more recent forms of political activism.
+            This is an interpretation suggested by the dedication; it
+            should not be presented as a documented statement of Blake's
+            intentions unless supported by an interview or other direct
+            source.
+          </p>
+        </div>
+        <div type="editorial-methodology" xml:id="editorial-methodology">
+          <head>Editorial methodology and evidential limits</head>
+          <p>This file is an analytical edition rather than a diplomatic transcription. It does not reproduce the complete lyrics. Textual comparison is based on the wording documented on the Bandcamp track page and on the Italian partisan version identified in the bibliography. Differences between witnesses or later performances may exist.</p>
+          <p>Track personnel, instrumentation, duration, release date and production credit are taken from Blake's Bandcamp track and album pages. Instrument credits are documentary evidence; descriptions of tempo, metre, vocal delivery, phrasing, dynamics and production require direct listening analysis and have therefore been left as fields for completion.</p>
+          <p>The Bandcamp track page credits the arrangement as traditional, arranged by Blake, while the album-level credits name Pugsley as arranger. The edition records this variation in the source metadata instead of assuming that the two credits are equivalent.</p>
+          <p>Interpretations of the English wording are distinguished from factual claims about authorship or intention. The dedication to Vittorio Arrigoni supports a commemorative reading, but no direct statement by Blake explaining the dedication has been identified in the sources used here.</p>
+        </div>
+        <div type="rights" xml:id="rights">
+          <head>Copyright and rights considerations</head>
+          <p>
+            Separate rights may apply to the traditional song, this
+            English-language adaptation, its arrangement, performance,
+            recording and any published transcription. The relevant rights
+            status and redistribution permissions have not been independently
+            established. This edition therefore makes no claim that the
+            lyrics or recording are in the public domain or available under
+            an open licence. The complete lyrics are not reproduced.
+          </p>
+        </div>
+        <div type="bibliography" xml:id="bibliography">
+          <head>Sources</head>
+          <listBibl>
+            <bibl>
+              <ptr target="#bandcamp-track"/>
+              <note>Track identification and musical source.</note>
+            </bibl>
+            <bibl>
+              <ptr target="#guardian-arrigoni"/>
+              <note>Historical reporting on Vittorio Arrigoni's death.</note>
+            </bibl>
+            <bibl>
+              <ptr target="#bandcamp-album"/>
+              <note>Album release date, duration, production and album-level credits.</note>
+            </bibl>
+            <bibl>
+              <ptr target="#antiwar-songs-blake"/>
+              <note>Supplementary record of the English-language version and its textual presentation.</note>
+            </bibl>
+            <bibl>
+              <ptr target="#italian-text-source"/>
+              <note>Textual reference for the Italian partisan version used in comparison.</note>
+            </bibl>
+          </listBibl>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

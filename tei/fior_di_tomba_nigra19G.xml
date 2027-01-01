@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="nigra-19G">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Fior di tomba (Nigra 19), version G: a digital transcription</title>
+        <respStmt><resp>Transcription from a screenshot and TEI encoding, AI-assisted by ChatGPT, to be checked by the editor</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <publicationStmt><p>Working file for a student digital edition of Bella ciao. The nineteenth-century text is in the public domain; the licence for the encoding is still to be chosen by the editor.</p></publicationStmt>
+      <sourceDesc>
+        <listBibl>
+          <bibl xml:id="nigra1888"><author>Costantino Nigra</author>, <title level="m">Canti popolari del Piemonte</title>, <pubPlace>Torino</pubPlace>: <publisher>Ermanno Loescher</publisher>, <date when="1888">1888</date>, no. 19, version G. <note>Page number not visible in the screenshot. Imprint to be checked against the title page.</note> <ref target="https://books.google.it/books?id=X9OxmIomIxgC&amp;pg=PR3&amp;hl=it&amp;source=gbs_selected_pages&amp;cad=1#v=onepage&amp;q&amp;f=false">Google Libri</ref></bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc><p>Comparison of the flower-on-the-grave motif in this ballad and in Bella ciao.</p></projectDesc>
+      <editorialDecl><p>Spelling, punctuation and dashes follow the page image. The wide space between hemistichs is encoded as caesura. All lines have an editorial number; the print numbers only even lines. Apostrophes are typographic. Uncertain readings are marked unclear.</p></editorialDecl>
+      <classDecl><taxonomy xml:id="motifs"><category xml:id="m_awakening"><catDesc>Awakening</catDesc></category><category xml:id="m_burial"><catDesc>Request for burial</catDesc></category><category xml:id="m_flower"><catDesc>Flower on the grave</catDesc></category><category xml:id="m_passersby"><catDesc>Passers-by</catDesc></category><category xml:id="m_cause"><catDesc>Why the dead are remembered</catDesc></category></taxonomy></classDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage><language ident="pms">Piedmontese</language><language ident="it">Italian (mixed forms in the poem, source note)</language><language ident="en">English (editorial text)</language></langUsage>
+      <particDesc><listPerson><person xml:id="fia"><persName>The daughter</persName></person><person xml:id="parent"><persName>The mother</persName></person></listPerson></particDesc>
+    </profileDesc>
+    <revisionDesc><change when="2026-12-29">First transcription and encoding.</change></revisionDesc>
+  </teiHeader>
+  <facsimile><graphic xml:id="img" url="Screenshot_2026-12-29_132512.png"/></facsimile>
+  <text xml:lang="en">
+    <front>
+      <div type="textualDescription"><head>Textual description</head>
+        <p>Version G has nine long lines in two hemistichs. A daughter asks to be married while the season of ripe plums and peaches is passing, and chooses a young man in prison. When told that he will be put to death, she asks to die and share a coffin with him. Roses and flowers are placed on the tomb; passers-by praise the scent and say that the girl died for love.</p></div>
+      <div type="context"><head>Context</head>
+        <p>The source note reads Bra, Alba, and names G. B. Gandino as transmitter. The version belongs to Nigra’s no. 19, Fior di tomba.</p></div>
+      <div type="comparison"><head>Relation to Bella ciao</head>
+        <p>The burial request, flowers, passers-by and cause of death can be compared with the partisan Bella ciao. Here the tomb is shared by the two lovers, the flowers are noticed by their scent and the death is for love, not freedom. Resemblance does not by itself prove descent.</p></div>
+    </front>
+    <body>
+      <div type="poem" n="19G" xml:lang="pms" facs="#img" corresp="#nigra1888">
+        <head>G</head>
+        <lg type="ballad">
+          <l n="1" xml:id="G1"><said who="#fia">O mare, maridè-me<caesura/> ch’a i passa la stagiun;</said></l>
+          <l n="2" xml:id="G2"><said who="#fia">Le brigne sun madüre,<caesura/> i persi sun già bun.</said></l>
+          <l n="3" xml:id="G3"><said who="#fia">O dè-me cul bel giuvo<caesura/> ch’a j’è ’nt cula përzun.</said></l>
+          <l n="4" xml:id="G4"><said who="#parent">— O fia, la mia fia,<caesura/> cul giuvo a ’l fan mürì.</said></l>
+          <l n="5" xml:id="G5"><said who="#fia">— S’a fan mürì cul giuvo,<caesura/> ch’a m’ fasso mürì mi;</said></l>
+          <l n="6" xml:id="G6"><said who="#fia"><seg ana="#m_burial">Ch’a m’ fasso fè na cássia<caesura/> ch’i stagu tüti dui.</seg></said></l>
+          <l n="7" xml:id="G7"><said who="#fia"><seg ana="#m_flower">E in sima de la tumba<caesura/> ch’a i büto d’ röze e fiur.</seg></said></l>
+          <l n="8" xml:id="G8"><said who="#fia"><seg ana="#m_passersby">La gent che passeranno<caesura/> diran: — O ’l bun odur! —</seg></said></l>
+          <l n="9" xml:id="G9"><said who="#fia"><seg ana="#m_cause">Diran: — J’è mort la bela,<caesura/> l’è morta për l’amur! —</seg></said></l>
+          </lg>
+        <trailer xml:lang="it">(<hi rend="italic">Bra</hi>, Alba. Trasmessa da <persName rend="smallcaps">G. B. Gandino</persName>)</trailer></div>
+    </body>
+  </text>
+</TEI>

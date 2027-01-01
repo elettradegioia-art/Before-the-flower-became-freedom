@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="nigra-19B">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Fior di tomba (Nigra 19), version B: a digital transcription</title>
+        <respStmt><resp>Transcription from a screenshot and TEI encoding, AI-assisted by ChatGPT, to be checked by the editor</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <publicationStmt><p>Working file for a student digital edition of Bella ciao. The nineteenth-century text is in the public domain; the licence for the encoding is still to be chosen by the editor.</p></publicationStmt>
+      <sourceDesc>
+        <listBibl>
+          <bibl xml:id="nigra1888"><author>Costantino Nigra</author>, <title level="m">Canti popolari del Piemonte</title>, <pubPlace>Torino</pubPlace>: <publisher>Ermanno Loescher</publisher>, <date when="1888">1888</date>, no. 19, version B. <note>Page 130.</note> <ref target="https://books.google.it/books?id=X9OxmIomIxgC&amp;pg=PR3&amp;hl=it&amp;source=gbs_selected_pages&amp;cad=1#v=onepage&amp;q&amp;f=false">Google Libri</ref></bibl>
+          <bibl xml:id="cai"><title>Fiore di tomba</title>, online transcription of Nigra’s versions from the edition by F. Castelli, E. Jona and A. Lovatto. <ref target="https://tecadigitale.cai.it/musica/ricerca_dettaglio.php?id=198951&amp;tipo=audio">CAI digital library</ref> <note>Secondary comparison only; to be used only as a check on the page image.</note></bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc><p>Comparison of the flower-on-the-grave motif in this ballad and in Bella ciao.</p></projectDesc>
+      <editorialDecl><p>Spelling, punctuation and dashes follow the page image. The wide space between hemistichs is encoded as caesura. All lines have an editorial number; the print numbers only even lines. Apostrophes are typographic. Uncertain readings are marked unclear.</p></editorialDecl>
+      <classDecl><taxonomy xml:id="motifs"><category xml:id="m_awakening"><catDesc>Awakening</catDesc></category><category xml:id="m_burial"><catDesc>Request for burial</catDesc></category><category xml:id="m_flower"><catDesc>Flower on the grave</catDesc></category><category xml:id="m_passersby"><catDesc>Passers-by</catDesc></category><category xml:id="m_cause"><catDesc>Why the dead are remembered</catDesc></category></taxonomy></classDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage><language ident="pms">Piedmontese</language><language ident="it">Italian (mixed forms in the poem, source note)</language><language ident="en">English (editorial text)</language></langUsage>
+      <particDesc><listPerson><person xml:id="fia"><persName>The daughter</persName></person><person xml:id="parent"><persName>A parent (father or mother not specified)</persName></person></listPerson></particDesc>
+    </profileDesc>
+    <revisionDesc><change when="2026-12-29">First transcription and encoding.</change></revisionDesc>
+  </teiHeader>
+  <facsimile><graphic xml:id="img" url="Screenshot_2026-12-29_132822.png"/></facsimile>
+  <text xml:lang="en">
+    <front>
+      <div type="textualDescription"><head>Textual description</head>
+        <p>Version B has fourteen long lines in two hemistichs. A father and mother want their daughter to marry a prince; she wants the young man who has been taken to prison. Told that he will die the next morning, she asks to die and share a tomb with her parents and her love. A flower will be planted at its foot; passers-by will smell it, admire it and recognise it as that of Rozina, who died for love.</p></div>
+      <div type="context"><head>Context</head>
+        <p>The source note reads Villa-Castelnuovo, Canavese, and says that the song was sung by grape-pickers of Villa-Castelnuovo and Castellamonte. It belongs to Nigra’s no. 19, Fior di tomba.</p></div>
+      <div type="comparison"><head>Relation to Bella ciao</head>
+        <p>The burial request, flower, passers-by and cause of death can be compared with the partisan Bella ciao, as can the exclamation on the beauty of the flower. The death here is for love, not freedom. Resemblance does not by itself prove descent.</p></div>
+    </front>
+    <body>
+      <div type="poem" n="19B" xml:lang="pms" facs="#img" corresp="#nigra1888">
+        <head>B</head>
+        <lg type="ballad">
+          <l n="1" xml:id="B1">Darè de la muntagna<caesura/> na bela fia a j’è,</l>
+          <l n="2" xml:id="B2">So pare e sua mare<caesura/> la völo maridè;</l>
+          <l n="3" xml:id="B3">Völo spuzè-la a ün prinse,<caesura/> a ün prinse imperadur.</l>
+          <l n="4" xml:id="B4"><said who="#fia">— Mi vöi nè re nè prinse,<caesura/> nè prinse imperadur;</said></l>
+          <l n="5" xml:id="B5"><said who="#fia">Mi vöi spuzè cul giuvo<caesura/> ch’a l’àn meinà an përzun.</said></l>
+          <l n="6" xml:id="B6"><said who="#parent">— O fia, mia fieta,<caesura/> l’è pa ’n partì da ti;</said></l>
+          <l n="7" xml:id="B7"><said who="#parent">Duman matin bunura<caesura/> a lo faran mürì.</said></l>
+          <l n="8" xml:id="B8"><said who="#fia">— S’a fan mürì cul giuvo,<caesura/> na vöi mürì dco mi.</said></l>
+          <l n="9" xml:id="B9"><said who="#fia"><seg ana="#m_burial">Mi faran fè na tumba,<caesura/> ch’a i stago tre cun mi,</seg></said></l>
+          <l n="10" xml:id="B10"><said who="#fia"><seg ana="#m_burial">Me pare e mia mare,<caesura/> l’amur an brass a mi.</seg></said></l>
+          <l n="11" xml:id="B11"><said who="#fia"><seg ana="#m_flower">Ai pè de cula tumba<caesura/> a piantaran d’ün fiur.</seg></said></l>
+          <l n="12" xml:id="B12"><said who="#fia"><seg ana="#m_passersby">Tüta la gent ch’a i passa<caesura/> a sentiran l’odur;</seg></said></l>
+          <l n="13" xml:id="B13"><said who="#fia"><seg ana="#m_passersby">Tüta la gent ch’a i passa<caesura/> diran: — O che bel fiur!</seg></said></l>
+          <l n="14" xml:id="B14"><said who="#fia"><seg ana="#m_cause">L’è ’l fiur de la Rozina<caesura/> ch’ l’è morta për l’amur. —</seg></said></l>
+          </lg>
+        <trailer xml:lang="it">(<hi rend="italic">Villa-Castelnuovo</hi>, Canavese. Cantata da vendemmiatrici di Villa-Castelnuovo e Castellamonte).</trailer></div>
+    </body>
+  </text>
+</TEI>

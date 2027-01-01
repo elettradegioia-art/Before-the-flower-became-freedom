@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="nigra-19C">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Fior di tomba (Nigra 19), version C: a digital transcription</title>
+        <respStmt><resp>Transcription from a screenshot and TEI encoding, AI-assisted by ChatGPT, to be checked by the editor</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <publicationStmt><p>Working file for a student digital edition of Bella ciao. The nineteenth-century text is in the public domain; the licence for the encoding is still to be chosen by the editor.</p></publicationStmt>
+      <sourceDesc>
+        <listBibl>
+          <bibl xml:id="nigra1888"><author>Costantino Nigra</author>, <title level="m">Canti popolari del Piemonte</title>, <pubPlace>Torino</pubPlace>: <publisher>Ermanno Loescher</publisher>, <date when="1888">1888</date>, no. 19, version C. <note>The poem ends on page 131; its opening is taken to be on page 130, where no number is visible. Imprint to be checked against the title page.</note> <ref target="https://books.google.it/books?id=X9OxmIomIxgC&amp;pg=PR3&amp;hl=it&amp;source=gbs_selected_pages&amp;cad=1#v=onepage&amp;q&amp;f=false">Google Libri</ref></bibl>
+          <bibl xml:id="cai"><title>Fiore di tomba</title>, online transcription of Nigra’s versions from the edition by F. Castelli, E. Jona and A. Lovatto. <ref target="https://tecadigitale.cai.it/musica/ricerca_dettaglio.php?id=198951&amp;tipo=audio">CAI digital library</ref> <note>Secondary comparison only; to be used only as a check on the page image.</note></bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc><p>Comparison of the flower-on-the-grave motif in this ballad and in Bella ciao.</p></projectDesc>
+      <editorialDecl><p>Spelling, punctuation and dashes follow the page image. The wide space between hemistichs is encoded as caesura. All lines have an editorial number; the print numbers only even lines. Apostrophes are typographic. Uncertain readings are marked unclear.</p></editorialDecl>
+      <classDecl><taxonomy xml:id="motifs"><category xml:id="m_awakening"><catDesc>Awakening</catDesc></category><category xml:id="m_burial"><catDesc>Request for burial</catDesc></category><category xml:id="m_flower"><catDesc>Flower on the grave</catDesc></category><category xml:id="m_passersby"><catDesc>Passers-by</catDesc></category><category xml:id="m_cause"><catDesc>Why the dead are remembered</catDesc></category></taxonomy></classDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage><language ident="pms">Piedmontese</language><language ident="it">Italian (mixed forms in the poem, source note)</language><language ident="en">English (editorial text)</language></langUsage>
+      <particDesc><listPerson><person xml:id="fia"><persName>The daughter</persName></person><person xml:id="parent"><persName>A parent (father or mother not specified)</persName></person></listPerson></particDesc>
+    </profileDesc>
+    <revisionDesc><change when="2026-12-29">First transcription and encoding.</change></revisionDesc>
+  </teiHeader>
+  <facsimile><graphic xml:id="img" url="Screenshot_2026-12-29_133019.png"/><graphic xml:id="img2" url="Screenshot_2026-12-29_133035.png"/></facsimile>
+  <text xml:lang="en">
+    <front>
+      <div type="textualDescription"><head>Textual description</head>
+        <p>Version C has thirteen long lines in two hemistichs and a printed refrain. A girl called the Majinota weeps for love in a tower. She refuses a prince and asks for the young man in prison; told that he will be put to death, she asks to die too. A wide pit is to hold her parents, her love and herself, with roses and flowers around it; passers-by will praise the scent and say that the girl died for love.</p></div>
+      <div type="context"><head>Context</head>
+        <p>The source note reads Cintano, Canavese, and says that the song was dictated by Teresa Bertino. It belongs to Nigra’s no. 19, Fior di tomba.</p></div>
+      <div type="comparison"><head>Relation to Bella ciao</head>
+        <p>The burial request, flowers, passers-by and cause of death can be compared with the partisan Bella ciao. Here roses and flowers are noticed by their scent and the death is for love, not freedom. Resemblance does not by itself prove descent.</p></div>
+    </front>
+    <body>
+      <div type="poem" n="19C" xml:lang="pms" facs="#img" corresp="#nigra1888">
+        <head>C</head><head type="sub">(Ritornello: <hi rend="italic">ti-ri-tu-la-le-na</hi>)</head>
+        <lg type="ballad">
+          <l n="1" xml:id="C1">Sü për cule muntagne<caesura/> a dían ch’a j’è na tur;</l>
+          <l n="2" xml:id="C2">S’a j’è la Majinota<caesura/> ch’a piura de l’amur.</l>
+          <l n="3" xml:id="C3">S’a völo dè-je ün prinsi,<caesura/> ün prinsi amperadur.</l>
+          <l n="4" xml:id="C4"><said who="#fia">— Mi j’ái pa fè dël prinsi,<caesura/> dël prinsi amperadur:</said></l>
+          <l n="5" xml:id="C5"><said who="#fia">Mi vöi cul giuvineto<caesura/> ch’a j’è ’n cule përzun.</said></l>
+          <l n="6" xml:id="C6"><said who="#parent">— Stà chieta, la mia fia,<caesura/> cul giuvo a ’l fan morir.</said></l>
+          <pb n="131" facs="#img2"/><l n="7" xml:id="C7"><said who="#fia">— S’à fan morir cul giuvo,<caesura/> c’a fasso morir mi.</said></l>
+          <l n="8" xml:id="C8"><said who="#fia"><seg ana="#m_burial">Faremo fè na tampa<caesura/> luntan tre mij da sì;</seg></said></l>
+          <l n="9" xml:id="C9"><said who="#fia"><seg ana="#m_burial">La farem lunga e larga,<caesura/> ch’a i stago tre cun mi,</seg></said></l>
+          <l n="10" xml:id="C10"><said who="#fia"><seg ana="#m_burial">Ch’a i staga pare e mare,<caesura/> l’amante an brass a mi.</seg></said></l>
+          <l n="11" xml:id="C11"><said who="#fia"><seg ana="#m_flower">Anturn di quela tampa<caesura/> piantran dle roze e fiur;</seg></said></l>
+          <l n="12" xml:id="C12"><said who="#fia"><seg ana="#m_passersby">Tüta la gent ch’a i passa<caesura/> diran: — Che bun odur! —</seg></said></l>
+          <l n="13" xml:id="C13"><said who="#fia"><seg ana="#m_cause">Diran: — J’è mort la bela,<caesura/> l’è morta për l’amur! —</seg></said></l>
+          </lg>
+        <trailer xml:lang="it">(<hi rend="italic">Cintano</hi>, Canavese. Dettata da <persName rend="smallcaps">Teresa Bertino</persName>)</trailer></div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,209 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bella Ciao: The Italian Partisan Version</title>
+        <respStmt>
+          <resp>TEI encoding and editorial preparation</resp>
+          <name>ChatGPT (OpenAI)</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Scholarly Edition of Bella Ciao</publisher>
+        <date when="2026">2026</date>
+        <availability status="unknown">
+          <p>
+            The song is traditionally associated with the Italian
+            anti-fascist resistance. The copyright status of the
+            particular textual witness consulted for this edition
+            has not been independently established. For that reason,
+            the complete lyrics are not reproduced here.
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Bella Ciao: Italian partisan version</title>
+          <note>
+            Online source consulted for the study of the Italian
+            lyrics. The source is supplied for consultation; its
+            bibliographic details and the textual witness should be
+            verified before formal publication.
+          </note>
+          <ptr target="https://www.canzonierepopolareitaliano.it/spip.php?article134"/>
+          <date type="accessed" when="2026-12-16">16 December 2026</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+
+    <encodingDesc>
+      <projectDesc>
+        <p>
+          This digital edition presents an editorial description,
+          textual observations and historical context for the Italian
+          partisan version of <title>Bella Ciao</title>. It does not
+          reproduce the complete lyrics.
+        </p>
+      </projectDesc>
+      <editorialDecl>
+        <p>
+          The complete lyrics have been omitted because the copyright
+          status of the particular textual witness consulted has not
+          been established. The prose descriptions and analysis are
+          editorial contributions. Statements about stanza structure
+          and recurring words refer to the textual witness identified
+          in the source description and should not be assumed to apply
+          identically to every version or performance of the song.
+        </p>
+      </editorialDecl>
+    </encodingDesc>
+
+    <profileDesc>
+      <abstract>
+        <p>
+          This edition concerns the Italian partisan version of
+          <title>Bella Ciao</title>, a song associated with anti-fascist
+          resistance, the partisan struggle and the cultural memory
+          of liberation.
+        </p>
+      </abstract>
+      <langUsage>
+        <language ident="it">Italian</language>
+        <language ident="en">English</language>
+      </langUsage>
+      <textClass>
+        <keywords>
+          <term>Italian folk song</term>
+          <term>Anti-fascist resistance</term>
+          <term>Italian partisans</term>
+          <term>Freedom</term>
+          <term>Collective memory</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+
+    <revisionDesc>
+      <change when="2026-12-29">Removed an inaccurate keyword scheme. Edited with AI assistance (Claude); to be checked by the editor.</change><change when="2026-12-29">
+        Revised TEI structure, metadata, editorial description,
+        textual analysis and historical-context wording.
+      </change>
+    </revisionDesc>
+  </teiHeader>
+
+  <text xml:lang="en">
+    <body>
+      <div type="song" subtype="partisan-version" xml:id="bella-ciao-partisan">
+        <head>Bella Ciao</head>
+
+        <div type="description" xml:id="content-description">
+          <head>Content description</head>
+          <p>
+            The song presents a speaker who encounters an invading
+            enemy and asks to be taken away to join the partisan
+            resistance. The speaker expresses a willingness to die
+            as a partisan and imagines being buried in the mountains,
+            beneath a flower. The flower can be read as a symbol of
+            sacrifice and remembrance: the partisan's individual
+            death becomes part of a wider collective memory of the
+            struggle for freedom and liberation from Nazi-Fascism.
+          </p>
+        </div>
+
+        <div type="textual-features" xml:id="textual-features">
+          <head>Textual features</head>
+          <p>
+            In the textual witness consulted, the song is organised
+            into six stanzas, each containing four lines. Repetition
+            is an important stylistic feature. Recurring words and
+            expressions, including <mentioned>fiore</mentioned>
+            (flower), <mentioned>bella ciao</mentioned> and
+            <mentioned>montagna</mentioned> (mountain), contribute
+            to the song's memorable, rhythmic and performative
+            character. The repeated refrain also supports collective
+            singing.
+          </p>
+          <p>
+            The first-person narrative voice gives the song the
+            perspective of an individual who chooses to join the
+            resistance. This personal account of commitment and
+            possible sacrifice can also be understood collectively:
+            the speaker's experience comes to represent a broader
+            partisan struggle. The mountain and the flower reinforce
+            this movement from an individual story towards shared
+            remembrance.
+          </p>
+        </div>
+
+        <div type="historical-context" xml:id="historical-context">
+          <head>The popularisation of the partisan version</head>
+          <p>
+            The 1964 Festival dei Due Mondi in Spoleto is an important
+            moment in the public popularisation of the partisan
+            version of <title>Bella Ciao</title>. Accounts of the
+            festival associate its programme with the presentation
+            of Italian popular songs concerning work, war and protest.
+            In the 1964 edition, the version associated with the
+            mondine, performed by Giovanna Daffini, reportedly opened
+            the programme, while the partisan version closed it.
+          </p>
+          <p>
+            The festival brought popular-song repertories into a
+            prominent cultural setting and helped expose audiences
+            beyond their original contexts of circulation to this
+            music. It is therefore more precise to describe Spoleto
+            as a significant moment in the partisan version's
+            popularisation than as the point at which the song
+            originated.
+          </p>
+          <p>
+            The original account associated the festival's reception
+            with a 1965 LP issued by I Dischi del Sole and with the
+            subsequent circulation of the partisan version in public
+            spaces and educational settings. These details are
+            retained as part of the edition's historical account,
+            but they require independent bibliographic confirmation
+            before being treated as fully documented facts.
+          </p>
+          <p>
+            The Festival dei Due Mondi has taken place in Spoleto
+            since 1958 and presents different art forms, including
+            music, dance, opera and visual arts.
+          </p>
+        </div>
+
+        <div type="editorial-methodology" xml:id="editorial-methodology">
+          <head>Editorial methodology</head>
+          <p>
+            This edition provides contextual and textual commentary
+            rather than a diplomatic or interpretative transcription
+            of the complete song. The stanza count and observations
+            about repeated words are based on the textual witness
+            consulted, not on a claim that all recorded or performed
+            versions share the same wording and structure.
+          </p>
+          <p>
+            The historical discussion has been phrased cautiously
+            where the evidence currently listed in the source
+            description is insufficient to establish broader claims
+            about circulation, audience reception or recording
+            history. Further primary and secondary sources should
+            be added to the bibliography to document these points.
+          </p>
+        </div>
+
+        <div type="editorial-note" xml:id="editorial-note">
+          <head>Editorial note</head>
+          <p>
+            The complete lyrics are not included because the
+            copyright status of the particular textual witness
+            consulted has not been established. The external source
+            is provided for consultation. The descriptions and
+            analysis in this edition are original editorial
+            contributions.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,286 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bella Ciao: Editorial Study of Manu Chao's Spanish-language Version</title>
+        <respStmt>
+          <resp>TEI encoding and editorial preparation</resp>
+          <name>ChatGPT (OpenAI)</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Scholarly Edition of Bella Ciao</publisher>
+        <date when="2026-12-29">29 December 2026</date>
+        <availability status="unknown">
+          <p>
+            This file contains editorial commentary and does not reproduce
+            the complete lyrics. The copyright and redistribution status of
+            the particular adaptation, translation, arrangement and recording
+            discussed here has not been independently established. No
+            public-domain or open-licence status is assumed.
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listBibl>
+          <bibl xml:id="lyrics-witness">
+            <title>Bella Ciao</title>
+            <author>Manu Chao</author>
+            <note>
+              Online lyrics page consulted as a textual reference for the
+              Spanish-language version. The page is not, by itself, evidence
+              for the date or publication history of a particular recording.
+              The transcription, variants and attribution should be checked
+              against an authoritative recording or publication before
+              formal scholarly use.
+            </note>
+            <ptr target="https://lyricstranslate.com/it/manu-chao-bella-ciao-lyrics.html"/>
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+
+    <encodingDesc>
+      <projectDesc>
+        <p>
+          This digital edition documents and analyses a Spanish-language
+          version of <title>Bella Ciao</title> associated with Manu Chao.
+          It focuses on the relationship between the adaptation and the
+          Italian partisan version, especially the treatment of recurring
+          imagery and politically charged vocabulary. The complete lyrics
+          are not transcribed.
+        </p>
+      </projectDesc>
+      <editorialDecl>
+        <p>
+          The commentary is based on the textual witness identified in the
+          source description and on the observations supplied for this
+          edition. Since the complete lyrics are not reproduced here,
+          claims about rhyme, stanza structure and the distribution of
+          repeated expressions are provisional and should be checked against
+          the full authorised textual witness or recording. Interpretations
+          of the adaptation are distinguished from claims about the artist's
+          documented intentions.
+        </p>
+      </editorialDecl>
+    </encodingDesc>
+
+    <profileDesc>
+      <abstract>
+        <p>
+          This study examines a Spanish-language adaptation of
+          <title>Bella Ciao</title> associated with Manu Chao. It considers
+          the adaptation's relationship to the Italian partisan song and
+          the interpretative significance of the reported substitution of
+          flower imagery with the exclamation <mentioned xml:lang="es">¡Revolución!</mentioned>.
+        </p>
+      </abstract>
+      <langUsage>
+        <language ident="en">English: editorial commentary</language>
+        <language ident="es">Spanish: language of the adaptation discussed</language>
+        <language ident="it">Italian: language of the version used for comparison</language>
+      </langUsage>
+      <textClass>
+        <keywords>
+          <term>Manu Chao</term>
+          <term>Bella Ciao</term>
+          <term>Spanish-language adaptation</term>
+          <term>Italian partisan song</term>
+          <term>Resistance</term>
+          <term>Translation and adaptation</term>
+          <term>Collective memory</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+
+    <revisionDesc>
+      <change when="2026-12-29">Reviewed; content unchanged. Edited with AI assistance (Claude); to be checked by the editor.</change><change when="2026-12-29">
+        Revised title, metadata, source description, editorial methodology,
+        textual analysis, comparison and rights statement. Claims requiring
+        independent verification are explicitly qualified.
+      </change>
+    </revisionDesc>
+  </teiHeader>
+
+  <text xml:lang="en">
+    <body>
+      <div type="song-study" xml:id="manu-chao-bella-ciao-study">
+        <head>Bella Ciao: Manu Chao's Spanish-language Version</head>
+
+        <note type="editorial" xml:id="textual-witness-note">
+          This document is an editorial study, not a complete transcription
+          of the song. The consulted online text is described in the source
+          bibliography. The supplied material indicates that the witness
+          includes a repeated refrain, an alternative wording in parentheses
+          and an incomplete final passage. These features should be checked
+          against the source before being treated as definitive textual
+          variants.
+        </note>
+
+        <div type="context" xml:id="context">
+          <head>Content and context</head>
+          <p>
+            The version discussed here presents a speaker who encounters an
+            invading force and expresses a desire to join the resistance.
+            Its narrative and central situation closely recall the Italian
+            partisan version of <title>Bella Ciao</title>. The adaptation
+            therefore retains a recognisable connection with the song's
+            established themes of resistance, sacrifice and freedom.
+          </p>
+          <p>
+            One reported textual difference occurs in the passage corresponding
+            to the Italian expression <mentioned xml:lang="it">Che bel fior</mentioned>
+            (roughly, “What a beautiful flower”), where the Spanish-language
+            version uses <mentioned xml:lang="es">¡Revolución!</mentioned>.
+            This substitution is particularly significant because it replaces
+            an image associated with remembrance and the partisan's sacrifice
+            with an explicit political term. This reading concerns the effect
+            of the wording in the version examined; it does not establish the
+            artist's personal intention.
+          </p>
+        </div>
+
+        <div type="textual-structure" xml:id="textual-structure">
+          <head>Textual structure and description</head>
+          <p>
+            The adaptation preserves central motifs associated with the
+            Italian partisan song, including resistance, freedom and the
+            possibility of sacrifice. Expressions reported in the consulted
+            Spanish-language witness include
+            <mentioned xml:lang="es">libertad</mentioned> (freedom),
+            <mentioned xml:lang="es">flor</mentioned> (flower) and
+            <mentioned xml:lang="es">montaña</mentioned> (mountain). Their
+            recurrence helps maintain links with the imagery of the Italian
+            version.
+          </p>
+          <p>
+            Repetition appears to remain an important feature of the
+            adaptation and contributes to its song-like, memorable structure.
+            The supplied analysis also suggests continuity in the rhyme
+            pattern. However, the extent to which the rhyme scheme is
+            preserved cannot be established conclusively without a complete
+            comparison of the relevant authorised texts or performances.
+          </p>
+          <p>
+            The Spanish term <mentioned xml:lang="es">guerrillero</mentioned>
+            and the Italian term <mentioned xml:lang="it">partigiano</mentioned>
+            can both refer, in this context, to a person engaged in armed
+            resistance. They should not automatically be treated as exact
+            equivalents in every historical or cultural context: each term
+            carries its own linguistic and historical associations.
+          </p>
+        </div>
+
+        <div type="comparative-analysis" xml:id="comparison">
+          <head>Comparison with the Italian partisan version</head>
+          <p>
+            The Spanish-language adaptation can be read as both a continuation
+            and a reinterpretation of the Italian partisan song. It retains
+            recognisable elements of the narrative and its vocabulary of
+            resistance, while the reported substitution of
+            <mentioned xml:lang="it">Che bel fior</mentioned> with
+            <mentioned xml:lang="es">¡Revolución!</mentioned> changes the
+            emphasis of the corresponding passage.
+          </p>
+          <p>
+            In the Italian version, the flower can be interpreted as an image
+            of the partisan's sacrifice and the remembrance that follows.
+            The word <mentioned xml:lang="es">¡Revolución!</mentioned>, by
+            contrast, names a political idea directly. The adaptation thus
+            offers a possible shift from symbolic imagery towards an explicit
+            expression of revolutionary commitment. This is an interpretation
+            of the textual difference, rather than proof that the adaptation
+            abandons the original song's commemorative meaning.
+          </p>
+          <p>
+            Considered together, the two versions illustrate how a song may
+            preserve a recognisable narrative while acquiring different
+            emphases through linguistic adaptation. A fuller account would
+            require a systematic comparison of complete, reliably sourced
+            textual witnesses and, where possible, the relevant recordings.
+          </p>
+        </div>
+
+        <div type="artist-context" xml:id="artist-context">
+          <head>Artist's context and interpretation</head>
+          <p>
+            Manu Chao's musical work is often discussed in relation to
+            multilingual expression, cultural exchange and social and
+            political themes, including inequality, marginalisation and
+            resistance. This broader context provides a useful framework
+            for interpreting his version of <title>Bella Ciao</title>.
+            The Spanish-language adaptation can be understood as placing
+            a song associated with Italian anti-fascist resistance into
+            another linguistic and cultural setting.
+          </p>
+          <p>
+            The use of <mentioned xml:lang="es">¡Revolución!</mentioned>
+            strengthens the explicitly political vocabulary of the passage
+            in which it appears. It may also make the song's language of
+            resistance resonate with a wider range of audiences. These are
+            interpretative possibilities, not documented statements of
+            Manu Chao's specific motivation for performing or adapting
+            this version. No direct statement of that motivation is
+            established by the source listed in this edition.
+          </p>
+        </div>
+
+        <div type="editorial-methodology" xml:id="editorial-methodology">
+          <head>Editorial methodology</head>
+          <p>
+            This file presents commentary rather than a diplomatic
+            transcription. The textual observations are based on the
+            online witness identified in the source description and on
+            the comparison points recorded during preparation of the
+            edition. The online lyrics page should be treated as a
+            reference witness, not as an independently verified critical
+            edition.
+          </p>
+          <p>
+            Before publication, the editor should verify the wording,
+            alternative readings, refrain and incomplete ending against
+            an authoritative source. The date and release history of the
+            particular recording should also be established independently;
+            the year previously associated with the item has therefore
+            not been presented here as a verified recording date.
+          </p>
+        </div>
+
+        <div type="video-recording" xml:id="video-recording">
+          <head>Video recording</head>
+          <p>
+          The following video presents Manu Chao's
+          interpretation of <title>Bella Ciao</title>:
+          <ref target="https://www.youtube.com/watch?v=qoBeqdrC3Jg">
+          Watch the video of Bella Ciao performed by Manu Chao
+          </ref>.
+        </p>
+      </div>
+
+        <div type="rights" xml:id="rights">
+          <head>Copyright and rights considerations</head>
+          <p>
+            Different rights may apply to the traditional song, particular
+            adaptations and translations, musical arrangements, performances
+            and sound recordings. The rights status of the Spanish-language
+            version and of the textual witness consulted has not been
+            independently established. This edition therefore makes no
+            claim that the material is in the public domain or available
+            under an open licence. The complete lyrics are not reproduced.
+          </p>
+        </div>
+
+        <div type="bibliography" xml:id="bibliography">
+          <head>Source</head>
+          <p>
+            The online lyrics page listed in the header was consulted as
+            a textual reference. Further primary and secondary sources
+            are needed to document the recording's release history,
+            the provenance of the adaptation and the artist's intentions.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

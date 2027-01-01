@@ -1,0 +1,166 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://vault.tei-c.org/P5/current/xml/tei/custom/schema/relaxng/tei_all.rng" schematypens="http://relaxng.org/ns/structure/1.0" type="application/xml"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="pernette-bilingual">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>La belle se siet au piet de la tour</title>
+        <title type="sub">Middle French edition and Modern French modernization (comparative folk-ballad corpus)</title>
+        <respStmt>
+          <resp>Modern French adaptation and thematic TEI encoding AI-assisted by ChatGPT</resp>
+          <orgName ref="#digital_edition_project">Digital Edition Project</orgName>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Unpublished working draft</publisher>
+        <date when="2026-12-29">29 December 2026</date>
+        <availability status="restricted">
+          <p>Unpublished working file prepared for a comparative digital edition project.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listBibl type="primary">
+          <bibl xml:id="gast1866">
+            <author>Armand Gasté</author>
+            <title level="m">Chansons normandes du XVe siècle :
+              publiées pour la première fois sur les mss de Bayeux
+              et de Vire, avec notes et introduction</title>
+            <pubPlace>Caen</pubPlace>
+            <publisher>E. Le Gost-Clérisse</publisher>
+            <date when="1866">1866</date>
+            <citedRange unit="page">125</citedRange>
+            <ref target="https://archive.org/details/chansonsnormande00gast/page/125/mode/2up">
+              Internet Archive digitized copy
+            </ref>
+          </bibl>
+        </listBibl>
+        <listBibl type="reception">
+          <bibl xml:id="musicancy2022">
+            <author>Musicancy</author>
+            <title level="m">Bella Donna: Programme du 26 juillet</title>
+            <date when="2022-07-26">26 July 2022</date>
+            <citedRange unit="page">6</citedRange>
+            <ref target="https://www.musicancy.org/wp-content/uploads/2022/07/Musicancy-Programme-26-juillet-V3.pdf#page=6">
+              Programme PDF
+            </ref>
+          </bibl>
+        </listBibl>
+        <listBibl type="comparative">
+          <bibl xml:id="bella_ciao">
+            <title level="m">Bella ciao</title>.
+            Traditional Italian folk and resistance song; comparative reference for shared funerary, floral, and public-witnessing motifs (via the Piedmontese ballad <title>Fior di tomba</title>, Nigra 19).
+          </bibl>
+        </listBibl>
+      <listOrg><org xml:id="digital_edition_project"><orgName>Digital Edition Project</orgName></org></listOrg></sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>Comparative bilingual TEI P5 encoding of the 15th-century French ballad <title>La belle se siet au piet de la tour</title> (associated with the <title>Pernette</title> ballad tradition) for cross-linguistic motif comparison alongside Italian folk ballads such as <title>Fior di tomba</title> (Nigra 19).</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>The Middle French section (<gi>div</gi> type="edition") retains source orthography, including the variant <mentioned>piet</mentioned> in the incipit/title versus <mentioned>pied</mentioned> in line 1. The Modern French section (<gi>div</gi> type="modernization") applies normalized modern French punctuation, capitalization, and balanced quotation marks.</p>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="motifs"><category xml:id="m_awakening"><catDesc>Awakening</catDesc></category><category xml:id="m_burial"><catDesc>Request for burial</catDesc></category><category xml:id="m_flower"><catDesc>Flower on the grave</catDesc></category><category xml:id="m_passersby"><catDesc>Passers-by</catDesc></category><category xml:id="m_cause"><catDesc>Why the dead are remembered</catDesc></category></taxonomy></classDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="frm">Middle French</language>
+        <language ident="fr">Modern French</language>
+      </langUsage>
+      <particDesc>
+        <listPerson>
+          <person xml:id="la_belle">
+            <persName>La belle</persName>
+            <note>Daughter lamenting her imprisoned beloved.</note>
+          </person>
+          <person xml:id="le_pere">
+            <persName>Le père</persName>
+            <note>Father questioning his daughter and announcing the execution.</note>
+          </person>
+        </listPerson>
+      </particDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Adopted the shared motif taxonomy; defined the project organisation; corrected modern French lines 5 and 7. Edited with AI assistance (Claude); to be checked by the editor.</change><change when="2026-12-29">
+        Added front-matter textual/content description and comparative analysis with Bella ciao (cross-referenced to comparative bibliography).
+      </change>
+      <change when="2026-12-29">
+        Normalized Modern French punctuation and capitalization; added pairwise line/stanza alignment, speaker markup, separated primary and reception bibliographies, and prefixed motif taxonomy IDs.
+      </change>
+      <change when="2026-12-16">
+        Added the modern French version and thematic annotations.
+      </change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <front>
+      <div type="textualDescription">
+        <head>Textual and Content Description</head>
+        <p><title>La belle se siet au piet de la tour</title> is a 15th-century French narrative ballad structured in 10 lines grouped into three stanzas 
+        (two quatrains followed by a closing couplet). It stages a stark, dramatic dialogue between a weeping maiden (<persName ref="#la_belle">la belle</persName>) 
+        seated at the foot of a tower and her father (<persName ref="#le_pere">le père</persName>). When her father offers her a husband or a lord 
+        (<mentioned xml:lang="frm">mari</mentioned> / <mentioned xml:lang="frm">seignour</mentioned>, ll. 3–4), she refuses both, declaring her sole devotion 
+        to her beloved imprisoned in the tower (<mentioned xml:lang="frm">le mien ami qui pourist en la tour</mentioned>, ll. 5–6). 
+        Upon learning that he will be hanged at daybreak (ll. 7–8), she asks to be buried beneath him so that passersby will recognize their faithfulness 
+        (<mentioned xml:lang="frm">veci loyaus amours</mentioned>, ll. 9–10). Formally, the Middle French text relies on assonance/rhyme in 
+        <mentioned>-our</mentioned> / <mentioned>-ous</mentioned>, concise formulaic exchanges, and minimal descriptive scaffolding, heightening the emotional immediacy of the closing plea.</p>
+      </div>
+      <div type="comparison" corresp="#bella_ciao">
+        <head>Comparison with Bella ciao</head>
+        <p>Although <title>La belle se siet au piet de la tour</title> belongs to the late-medieval French ballad tradition (linked to the <title>Pernette</title> cycle) 
+        rather than the 19th-century Piedmontese corpus, it exhibits striking structural and thematic parallels with <title>Bella ciao</title>—particularly through the 
+        intermediary motifs shared with <title>Fior di tomba</title> (Nigra 19).</p>
+        <list>
+          <item><label>Request for burial</label>: In stanza 3, the protagonist asks her father to bury her beneath her executed beloved (<mentioned xml:lang="frm">enfouyés moi dessous</mentioned>, l. 9). 
+          This mirrors the funerary testament in <title>Bella ciao</title>, where the speaker instructs comrades to bury him up on the mountain (<quote xml:lang="it">seppellire lassù in montagna</quote>).</item>
+          <item><label>Public witnessing &amp; passersby</label>: Both songs conclude by invoking future passersby (<mentioned xml:lang="frm">les gens</mentioned>, l. 10 vs. <quote xml:lang="it">la gente che passerà</quote>) 
+          who encounter the burial site and interpret its meaning aloud.</item>
+          <item><label>Commemorative speech &amp; memory</label>: The passersby in the French ballad proclaim <mentioned xml:lang="frm">veci loyaus amours</mentioned> (l. 10), turning the grave into a lasting monument to faithful love. 
+          In <title>Bella ciao</title>, the same public-witnessing formula commemorates the flower of the partisan who died for freedom (<quote xml:lang="it">è il fiore del partigiano morto per la libertà</quote>).</item>
+          <item><label>Divergence in symbolism &amp; stakes</label>: Whereas <title>Fior di tomba</title> and <title>Bella ciao</title> introduce a blooming flower (<quote xml:lang="it">un bel fior</quote>) and shift the emotional register toward romantic betrayal 
+          (Nigra 19) or anti-fascist resistance (<title>Bella ciao</title>), <title>La belle se siet au piet de la tour</title> omits floral imagery entirely and anchors its dramatic tension in familial authority, imprisonment, and condemned love.</item>
+        </list>
+      </div>
+    </front>
+    <body>
+      <div type="edition" xml:lang="frm">
+        <head>Middle French text</head>
+        <lg type="stanza" xml:id="f_st1" n="1" corresp="#m_st1">
+          <l xml:id="f1" n="1" corresp="#m1">La belle se siet au pied<note resp="#digital_edition_project">Printed as <mentioned>piet</mentioned> in the conventional title/incipit (<gi>title</gi> above).</note> de la tour,</l>
+          <l xml:id="f2" n="2" corresp="#m2">Qui pleure et soupire et maine grand dolour.</l>
+          <l xml:id="f3" n="3" corresp="#m3">Son père lui demande : <said who="#le_pere">« Fille qu’avez-vous</said></l>
+          <l xml:id="f4" n="4" corresp="#m4"><said who="#le_pere">Volez-vous mari ou volez-vous seignour ? »</said></l>
+        </lg>
+        <lg type="stanza" xml:id="f_st2" n="2" corresp="#m_st2">
+          <l xml:id="f5" n="5" corresp="#m5"><said who="#la_belle">« Je ne veul mari, je ne veul seignour,</said></l>
+          <l xml:id="f6" n="6" corresp="#m6"><said who="#la_belle">Je veul le mien ami qui pourist en la tour.</said></l>
+          <l xml:id="f7" n="7" corresp="#m7"><said who="#le_pere">– Et par Dieu belle fille a celui faudres vous,</said></l>
+          <l xml:id="f8" n="8" corresp="#m8"><said who="#le_pere">Car il sera pendu demain au point du jour. »</said></l>
+        </lg>
+        <lg type="stanza" xml:id="f_st3" n="3" corresp="#m_st3">
+          <l xml:id="f9" n="9" corresp="#m9"><said who="#la_belle">–« Et père s’on le pend <seg ana="#m_burial">enfouyés moi dessous</seg>,</said></l>
+          <l xml:id="f10" n="10" corresp="#m10"><said who="#la_belle">Si diront <seg ana="#m_passersby">les gens</seg> : <seg ana="#m_cause">veci loyaus amours</seg>. »</said></l>
+        </lg>
+      </div>
+      <div type="modernization" xml:lang="fr">
+        <head>Modern French version</head>
+        <lg type="stanza" xml:id="m_st1" n="1" corresp="#f_st1">
+          <l xml:id="m1" n="1" corresp="#f1">La belle assise au pied de la tour</l>
+          <l xml:id="m2" n="2" corresp="#f2">pleure, soupire et montre grande douleur.</l>
+          <l xml:id="m3" n="3" corresp="#f3">Son père lui demande : <said who="#le_pere">« Fille, qu’avez-vous ?</said></l>
+          <l xml:id="m4" n="4" corresp="#f4"><said who="#le_pere">Voulez-vous mari ou seigneur ? »</said></l>
+        </lg>
+        <lg type="stanza" xml:id="m_st2" n="2" corresp="#f_st2">
+          <l xml:id="m5" n="5" corresp="#f5"><said who="#la_belle">« Je ne veux ni mari, ni seigneur.</said></l>
+          <l xml:id="m6" n="6" corresp="#f6"><said who="#la_belle">Je veux mon ami qui pourrit dans la tour.</said></l>
+          <l xml:id="m7" n="7" corresp="#f7"><said who="#le_pere">– Par Dieu, belle fille, de celui-là vous devrez vous passer,</said></l>
+          <l xml:id="m8" n="8" corresp="#f8"><said who="#le_pere">car il sera pendu demain au point du jour. »</said></l>
+        </lg>
+        <lg type="stanza" xml:id="m_st3" n="3" corresp="#f_st3">
+          <l xml:id="m9" n="9" corresp="#f9"><said who="#la_belle">« Père, si on le pend, <seg ana="#m_burial">enfouissez-moi dessous</seg> !</said></l>
+          <l xml:id="m10" n="10" corresp="#f10"><said who="#la_belle"><seg ana="#m_passersby">Les gens</seg> diront alors : <seg ana="#m_cause">voici loyal amour</seg>. »</said></l>
+        </lg>
+      </div>
+    </body>
+  </text>
+</TEI>

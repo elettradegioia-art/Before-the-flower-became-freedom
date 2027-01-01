@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="bella-ciao-mondine" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bella ciao (delle mondine): TEI record</title>
+        <respStmt>
+          <resp>Digital transcription, metadata, and TEI encoding</resp>
+          <orgName ref="#digital_edition_project">Digital Edition Project</orgName>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Unpublished digital research record</publisher>
+        <date when="2026-12-29">29 December 2026</date>
+        <availability status="restricted">
+          <p>This file contains descriptive metadata, editorial analysis, and a source reference only. The complete lyrics are intentionally omitted because permission to redistribute the LyricsTranslate text has not been established. No licence for the lyrics is granted by this record.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listBibl type="web_reference">
+          <bibl xml:id="lyricstranslate_daffini">
+            <title level="a">Bella ciao (delle mondine)</title>
+            <respStmt>
+              <resp>Performer / interpreter (traditional oral song)</resp>
+              <persName ref="#daffini_giovanna">Giovanna Daffini</persName>
+            </respStmt>
+            <publisher>LyricsTranslate</publisher>
+            <ptr target="https://lyricstranslate.com/it/giovanna-daffini-bella-ciau-delle-mondine-lyrics.html"/>
+            <note>Web source consulted for the song title and lyrics. User-contributed lyrics platforms are not primary archival witnesses; the lyrics are not reproduced here pending rights clearance.</note>
+          </bibl>
+        </listBibl>
+        <listPerson>
+          <person xml:id="daffini_giovanna">
+            <persName>Giovanna Daffini</persName>
+            <note>Italian folk singer and former mondina renowned for performing and transmitting the mondine version of <title>Bella ciao</title>.</note>
+          </person>
+        </listPerson>
+        <listOrg>
+          <org xml:id="digital_edition_project">
+            <orgName>Digital Edition Project</orgName>
+          </org>
+        </listOrg>
+      </sourceDesc>
+    </fileDesc>
+
+    <encodingDesc>
+      <projectDesc>
+        <p>This TEI P5 record documents the <title>mondine</title> version of <title>Bella ciao</title> as part of a comparative folk-song research corpus alongside <title>Fior di tomba</title> (Nigra 19) and <title>La belle se siet au piet de la tour</title>. Complete lyrics are omitted pending independent rights verification.</p>
+      </projectDesc>
+      <editorialDecl>
+      <p>Short cited words and phrases used strictly for analytical commentary are encoded with <gi>mentioned</gi> or <gi>quote</gi> and tagged with <att scheme="TEI">xml:lang</att> (<val>it</val>).</p>
+      </editorialDecl>
+    </encodingDesc>
+
+    <profileDesc>
+      <langUsage>
+        <language ident="en">English (editorial metadata and commentary)</language>
+        <language ident="it">Italian (song title and brief analytical quotations)</language>
+      </langUsage>
+      <textClass>
+        <keywords>
+          <term>Bella ciao</term>
+          <term>Mondine</term>
+          <term>Italian work song</term>
+          <term>Northern Italy</term>
+          <term>Labor protest</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+
+    <revisionDesc>
+      <change when="2026-12-29">Corrected a translation; replaced the unsupported bridge claim. Edited with AI assistance (Claude); to be checked by the editor.</change><change when="2026-12-29">Merged duplicate <gi>text</gi> elements into a single TEI-valid <gi>text</gi> with <gi>front</gi> and <gi>body</gi>; added <att>xml:id</att>, <gi>availability</gi>, <gi>listPerson</gi>, <gi>listOrg</gi>, comparative note, inline Italian markup, and corrected prose typos.</change>
+      <change when="2026-12-16">Prepared a copyright-conscious TEI record; omitted the complete lyrics pending rights clearance.</change>
+    </revisionDesc>
+  </teiHeader>
+
+  <text>
+    <front>
+      <div type="editorial-description">
+        <head>Description of the song</head>
+        <p>This version of <title>Bella ciao</title> belongs to the <mentioned xml:lang="it">mondine</mentioned>—women agricultural workers employed in the rice fields of Northern Italy—and depicts their exhausting daily labor.
+        Unlike the better-known partisan version, which centers on anti-fascist resistance, the <mentioned xml:lang="it">mondine</mentioned> song voices solidarity, hardship, and protest in demanding social justice.</p>
+      </div>
+
+      <div type="textual-analysis">
+        <head>Textual analysis of the lyrics</head>
+        <p>The speaker introduces herself with a feminine persona (<quote xml:lang="it">Alla mattina, appena alzata</quote>, “In the morning, as soon as I got up”). The text evokes harsh working conditions through concrete imagery 
+        such as <mentioned xml:lang="it">zanzare</mentioned> (mosquitoes) and the <mentioned xml:lang="it">risaia</mentioned> (rice field). A male overseer (<mentioned xml:lang="it">capo</mentioned>) stands over the workers holding a 
+        <mentioned xml:lang="it">bastone</mentioned> (stick) while they remain <mentioned xml:lang="it">curve</mentioned> (bent over) transplanting rice, underscoring the rigid hierarchy between laborer and supervisor. 
+        In the final two stanzas, the workers assert their desire to work freely; the repeated refrains <quote xml:lang="it">bella ciao</quote> and <mentioned xml:lang="it">libertà</mentioned> (freedom) reinforce a message of collective solidarity and social justice.</p>
+      </div>
+
+      <div type="comparison">
+        <head>Comparative context within the corpus</head>
+        <p>The dating of this text is debated. It has been attributed to Vasco Scansani, writing after the Second World War (a position reported for the historian Cesare Bermani). It is therefore not treated here as a proven bridge between nineteenth-century ballads and the partisan song.<ref target="https://www.rockol.it/news-732079/bella-ciao-credenze-e-versioni">Rockol: summary of the debate (secondary source)</ref></p>
+      </div>
+    </front>
+
+    <body>
+      <div type="song" corresp="#lyricstranslate_daffini">
+        <head>Bella ciao (delle mondine)</head>
+        <note type="editorial">The full lyrics are not included in this public-deposit version. Consult the source webpage referenced in <gi>sourceDesc</gi> for the complete text.</note>
+      </div>
+    </body>
+  </text>
+</TEI>

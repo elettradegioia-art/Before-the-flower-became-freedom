@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bella Ciao in <title level="m">La casa de papel</title>: Performance, Memory and Dramatic Recontextualisation</title>
+        <respStmt>
+          <resp>TEI encoding, editorial preparation and commentary</resp>
+          <name>Digital Scholarly Edition project</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Digital Scholarly Edition of Bella Ciao</publisher>
+        <date when="2026-12-29">29 December 2026</date>
+        <availability status="restricted">
+          <p>This edition provides descriptive, analytical and bibliographical commentary. It does not reproduce the complete lyrics or audiovisual content. Rights in the song, individual recordings, the television series and third-party video uploads may be held by different rights holders. No permission to redistribute those materials is asserted.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listBibl>
+          <bibl xml:id="video-witness">
+            <title>Bella Ciao - La Casa de Papel</title>
+            <author>harisego</author>
+            <date when="2019-05-29">29 May 2019</date>
+            <ref target="https://www.youtube.com/watch?v=9ao4FEaDGhQ">YouTube video</ref>
+            <note>Third-party upload, not an official Netflix publication. The YouTube metadata identifies the clip as featuring El Profesor and Berlin. The upload description includes a lyric transcription and translation; this edition does not reproduce that material and does not treat the uploader's transcription as an authoritative transcript of the soundtrack.</note>
+            <note>Accessed 29 December 2026. The online page was accessible for metadata, but a frame-by-frame audiovisual inspection and reliable playback-derived timecode verification were not available during this revision.</note>
+          </bibl>
+          <bibl xml:id="series-record">
+            <title>La casa de papel (Money Heist)</title>
+            <author>Álex Pina, creator</author>
+            <publisher>Vancouver Media; Netflix</publisher>
+            <ref target="https://www.netflix.com/title/80192098">Netflix official series page</ref>
+            <ref target="https://about.netflix.com/en/news/la-casa-de-papel-p-5-the-heist-comes-to-an-end">Netflix production announcement, 31 July 2020</ref>
+            <note>Netflix identifies Álex Pina as creator and Vancouver Media as producer. The exact episode containing the Professor–Berlin performance, its episode title, and its numbering in the original broadcast and Netflix catalogue have not been independently established for this edition. The earlier draft's designation “Season 1, Episode 13” is therefore retained only as an unverified claim, not as confirmed metadata.</note>
+          </bibl>
+          <bibl xml:id="anpi-history">
+            <author>Associazione Nazionale Partigiani d'Italia (ANPI)</author>
+            <title>Bella Ciao</title>
+            <date when="2012-12-25">25 December 2012</date>
+            <ref target="https://www.anpi.it/bella-ciao">ANPI historical overview</ref>
+            <note>Useful for the history of the song's reception and for the distinction between the partisan and mondine traditions. The article itself stresses that the song's history and the chronology of its establishment as a Resistance emblem are complex.</note>
+          </bibl>
+          <bibl xml:id="pestelli">
+            <author>Carlo Pestelli</author>
+            <title>Bella ciao, la canzone della libertà</title>
+            <publisher>Add Editore</publisher>
+            <date when="2016">2016</date>
+            <ref target="https://www.anpi.it/bibliografia/bella-ciao-la-canzone-della-liberta">ANPI bibliographical record</ref>
+            <note>Book-length historical study of the song's possible origins, circulation and later international reception. Consult the printed edition for a specific textual witness; this bibliographical record is not itself a primary lyric source.</note>
+          </bibl>
+          <bibl xml:id="portable-monument">
+            <title>Bella ciao: A portable monument for transnational activism</title>
+            <ref target="https://journals.sagepub.com/doi/10.1177/13678779221145374">International Journal of Cultural Studies article</ref>
+            <note>Scholarly discussion of the song's oral circulation, textual encoding and context-dependent political reuses. The article also cautions against treating the song's origins as a simple, uncontested story.</note>
+          </bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>This edition studies the performance and narrative use of <title>Bella Ciao</title> in <title>La casa de papel</title>. It considers the relationship between the song's association with Italian anti-fascist resistance, the fictional family history attributed to the Professor, and the song's dramatic function within the heist narrative.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>The edition is analytical rather than diplomatic: it does not provide a complete lyric transcription, a shot-by-shot transcript, or a music transcription. Claims are distinguished as follows: documented metadata is attributed to its source; statements inherited from the earlier project draft are identified as draft-derived; interpretations are presented as readings; and details requiring direct playback or access to an identified episode version are marked as unverified or pending.</p>
+        <p>Copyright-conscious textual comparison is conducted through descriptions of structure and variation rather than reproduction of substantial lyric passages. The third-party YouTube description is treated as paratext supplied by the uploader, not as an authoritative transcription of the soundtrack.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <abstract>
+        <p>This study examines the use of <title>Bella Ciao</title> in a scene represented online as showing the Professor and Berlin singing together. The project draft connects the song to the Professor's grandfather, described as an Italian partisan, and to Tokyo's narration. The scene can be read as transferring the song's established associations with resistance and collective memory into the fictional world of the series. The analogy between historical partisans and fictional robbers is a dramatic construction, not a claim of historical equivalence.</p>
+      </abstract>
+      <langUsage>
+        <language ident="en">English: language of this edition</language>
+        <language ident="it">Italian: language identified for the song performance</language>
+        <language ident="es">Spanish: principal language of the series</language>
+      </langUsage>
+      <textClass>
+        <keywords>
+          <term>Bella Ciao</term>
+          <term>La casa de papel</term>
+          <term>Money Heist</term>
+          <term>Italian Resistance</term>
+          <term>Anti-fascist memory</term>
+          <term>Audiovisual performance</term>
+          <term>Musical adaptation</term>
+          <term>Cultural recontextualisation</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-29">Fixed div nesting; removed placeholders and references to missing worksheets. Edited with AI assistance (Claude); to be checked by the editor.</change><change when="2026-12-29">Reworked the source description and bibliography; added the supplied YouTube reference and its uploader metadata; corrected malformed markup in the video section; separated verified metadata from draft-derived claims; clarified that episode identification, playback timecodes and detailed audiovisual observations remain unverified.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="en">
+    <body>
+      <div type="audiovisual-study" xml:id="study">
+        <head><title level="m">Bella Ciao</title> in <title level="m">La casa de papel</title></head>
+
+        <div type="content-description" xml:id="content-description">
+          <head>Content and narrative description</head>
+          <p>The project draft describes a scene in which the Professor and Berlin sing <title>Bella Ciao</title> together. It reports that the Professor learned the song from his grandfather, who had been an Italian partisan, and that Tokyo's narration supplies this family and historical frame. These details are retained as the project's scene account; they should be checked against the relevant episode version before being treated as independently verified episode facts.</p>
+          <p>Within the narrative, the song has a double function. It evokes a historical tradition associated with anti-fascist resistance, while also providing the fictional group with a language of solidarity and shared identity. This can be interpreted as a deliberate dramatic analogy. It does not make the actions, political circumstances or historical status of the fictional robbers equivalent to those of the Italian partisans.</p>
+        </div>
+
+      <div type="episode-identification" xml:id="episode-identification">
+  <head>Episode identification</head>
+  <p>
+    The scene examined in this edition comes from <title>La casa de papel</title> (international title:<title>Money Heist</title>). 
+    The episode number and title have not been independently verified against the release consulted. The reference to “Season 1, Episode 13” in the
+    earlier project draft is therefore treated as provisional.
+  </p>
+</div>
+
+        <div type="visual-analysis" xml:id="visual-analysis">
+          <head>Visual and dramatic analysis</head>
+          <p>The supplied draft characterises the setting as an intimate, dimly lit room and describes the Professor and Berlin as seated facing one another. On that account, the scene can be read as a private exchange rather than a public performance. The face-to-face arrangement may foreground their relationship and the transmission of memory between characters. These observations remain draft-derived until checked against the video and the episode master.</p>
+          <p>The relation between song and narration is analytically important. Tokyo's narration, as described in the draft, frames the song historically, while the Professor's family story gives it an inherited, intergenerational dimension. The performance consequently operates both as a musical event and as a narrative device through which the series constructs a past for the characters.</p>
+          </div>
+
+        <div type="musical-analysis" xml:id="musical-analysis">
+          <head>Musical analysis</head>
+            <p>The performance of <title>Bella Ciao</title> in <title>La casa de papel</title> retains the song's recognisable Italian-language form and refrain. Its musical presence is
+            significant not only because it recalls the song's historical association with the Italian Resistance, but also because it functions as a point of connection between the Professor and
+            Berlin. The act of singing transforms the song into a shared performance through which the characters' personal relationship is associated with a broader history of political struggle,
+            solidarity and resistance.
+            </p>
+            <p> The use of the song within a television drama also changes its context of reception. Rather than being presented solely as a partisan or protest song, <title>Bella Ciao</title> becomes part
+            of the series' narrative and contributes to the construction of its characters and themes. The familiar melody and refrain allow the song to retain its cultural resonance while acquiring a
+            specific dramatic function within the fictional world of the series.
+           </p>
+          <p> This edition focuses on the song's narrative and cultural significance rather than on a technical examination of the recording. Instrumentation, tempo, metre, vocal delivery and sound mixing are therefore not described in detail.
+          </p>
+        </div>
+
+        
+
+        <div type="textual-comparison" xml:id="textual-comparison">
+          <head>Copyright-conscious textual comparison</head>
+          <p>The performance is identified in the project draft as Italian-language and as drawing on the partisan form of <title>Bella Ciao</title>. The supplied YouTube upload's description contains a lyric transcription and translation, but that text is uploader-provided paratext. It is not, by itself, proof that every word, repetition or stanza in the description matches the audio or the television episode.</p>
+          <p>The historical background to the song is not reducible to a single uncontested origin story. ANPI's overview discusses the complex history of the song and its later establishment as a symbol of the Resistance; Carlo Pestelli's study and the scholarly article listed in the bibliography provide further context for circulation, textual variation and re-use. A specific printed or archival partisan text should be selected as the base witness before detailed collation is claimed.</p>
+          <p>No collation is offered: a verified base text and performance transcript are not available.</p><p>The earlier draft's assertion that the rhyme scheme is preserved is not demonstrated by the evidence currently documented and is not retained as a factual conclusion.</p>
+        </div>
+
+        <div type="cultural-context" xml:id="cultural-context">
+          <head>Historical and cultural context</head>
+          <p><title>Bella Ciao</title> is widely associated with the Italian anti-fascist Resistance, but its historical formation and circulation are complex. ANPI's historical overview notes the song's contested history and the later process through which it became an emblem of the Resistance. 
+          Pestelli's study traces the song's possible musical and social pathways, while recent scholarship examines its oral circulation and changing political uses. The song should therefore be described as a historically layered cultural form, not as a text with one simple, fully settled origin.</p>
+          <p>In <title>La casa de papel</title>, the song is recontextualised within a contemporary fictional narrative. The Professor's family history connects the performance to inherited memory; the group's association with resistance gives the song a new dramatic function. 
+          This reuse may increase the song's international visibility while also shifting its referent from a historical anti-fascist struggle to a fictional heist narrative.</p>
+          <p>The interpretive distinction is essential: a television series can borrow the symbolic vocabulary of resistance without establishing a historical or ethical equivalence between its characters and the people who fought fascism.</p>
+        </div>
+
+        <div type="editorial-methodology" xml:id="editorial-methodology">
+          <head>Editorial method, evidence and limitations</head>
+          <p>This edition distinguishes four evidential levels: (1) metadata documented by an identified source; (2) descriptions inherited from the original project draft; (3) interpretations proposed by the editor; and (4) observations still requiring direct verification. The source of a claim should remain visible in the prose or notes.</p>
+          <p>The supplied YouTube link is a third-party upload by the channel harisego, published on 29 May 2019 according to the page metadata. It is useful as an access point to the scene and as evidence of the clip's online circulation. It is not an official production source and may differ from the episode in editing, soundtrack, subtitles or framing.</p>
+          <p>The exact episode identification, episode title, release numbering and playback timecodes remain unresolved. No systematic visual or musical analysis is offered. The edition does not pretend that the video has been examined frame by frame or that its audio has been subjected to formal musical analysis.</p>
+          <p>For textual comparison, the uploader's lyric description is not substituted for an independently selected Italian partisan base text. The final edition should cite the precise edition used and report structural variation without reproducing complete copyrighted lyrics.</p>
+        </div>
+
+        <div type="video-resource" xml:id="video-resource">
+          <head>Video and audiovisual reference</head>
+          <p><ref target="https://www.youtube.com/watch?v=9ao4FEaDGhQ">Bella Ciao - La Casa de Papel (YouTube)</ref></p>
+          <list>
+            <item><label>Date accessed:</label> 29 December 2026.</item>
+            <item><label>Rights note:</label> Linking to the video does not imply permission to download, reproduce, edit or redistribute it.</item>
+          </list>
+        </div>
+
+        <div type="editorial-note" xml:id="editorial-note">
+          <head>Editorial note</head>
+          <p>This is a descriptive and interpretive edition, not a complete transcription of the song or episode. The omission of full lyrics and audiovisual material is deliberate. 
+          Unverified scene, episode and musical details are marked as such so that the edition remains transparent about the limits of its evidence.</p>
+        </div>
+
+        <div type="bibliography" xml:id="bibliography">
+          <head>Bibliography and audiovisual sources</head>
+          <listBibl>
+            <bibl><ptr target="#video-witness"/> <note>Third-party audiovisual access copy; metadata and uploader description only.</note></bibl>
+            <bibl><ptr target="#series-record"/> <note>Official series and production information.</note></bibl>
+            <bibl><ptr target="#anpi-history"/> <note>Historical overview from the Italian National Association of Partisans.</note></bibl>
+            <bibl><ptr target="#pestelli"/> <note>Historical monograph; consult the book itself for a selected textual witness.</note></bibl>
+            <bibl><ptr target="#portable-monument"/> <note>Peer-reviewed scholarship on transnational circulation and reuse.</note></bibl>
+          </listBibl>
+        </div>
+    </div>
+</body>
+  </text>
+</TEI>
